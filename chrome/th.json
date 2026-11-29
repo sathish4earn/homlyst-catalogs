@@ -1,5 +1,5 @@
 {
-  "version": 54,
+  "version": 55,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ค้นหา",
@@ -2212,6 +2212,29 @@
     "trip_route_rest": "เส้นทางสำหรับช่วงที่เหลือของวัน",
     "trip_open_maps_link": "เปิดลิงก์ Google Maps",
     "trip_today_button": "%1$s · วันที่ %2$s",
-    "trip_remove_place_q": "เอา %1$s ออกไหม"
+    "trip_remove_place_q": "เอา %1$s ออกไหม",
+    "trip_pages_title": "หน้าประจำวัน",
+    "trip_pages_write": "เขียนหน้าของฉันสำหรับวันที่ %1$s",
+    "trip_pages_edit": "แก้ไข",
+    "trip_pages_read_more": "อ่านต่อ",
+    "trip_pages_editor_title": "หน้าของฉัน · วันที่ %1$s",
+    "trip_pages_editor_hint": "เขียนเรื่องวันนี้ของคุณ: เห็นอะไร กินอะไร และชอบอะไรที่สุด ทุกคนในทริปอ่านได้",
+    "trip_pages_placeholder": "วันนี้เรา…",
+    "trip_pages_premium_more": "ทริป Premium เขียนหน้าได้ยาวขึ้น สูงสุด %1$s ตัวอักษร",
+    "trip_link_make": "แชร์ลิงก์รูป",
+    "trip_link_on": "ลิงก์รูปเปิดอยู่ · ถึง %1$s",
+    "trip_link_on_body": "ใครก็ตามที่มีลิงก์ดูและดาวน์โหลดรูปของทริปนี้ได้ แม้ไม่มีแอป",
+    "trip_link_share": "แชร์ลิงก์",
+    "trip_link_off": "ปิด",
+    "trip_link_share_text": "%1$s — รูปทริปของเรา ดูทั้งหมดและดาวน์โหลดได้ที่: %2$s",
+    "trip_link_premium_title": "แชร์รูปทริปด้วยลิงก์เดียว",
+    "trip_link_premium_body": "ลิงก์เดียวสำหรับรูปทั้งหมดของทริป: ญาติๆ ดูและดาวน์โหลดได้บนโทรศัพท์หรือแล็ปท็อปเครื่องไหนก็ได้ แม้ไม่มี HomLyst นี่คือ Premium และสมาชิก Premium เพียงคนเดียวก็ปลดล็อกให้ทั้งทริป",
+    "trip_album_save": "บันทึกลงโทรศัพท์",
+    "trip_album_saved": "บันทึกลงโทรศัพท์แล้ว",
+    "trip_album_save_failed": "บันทึกไม่ได้ ตรวจสอบอินเทอร์เน็ตแล้วลองอีกครั้ง",
+    "trip_album_save_all": "บันทึกรูปทั้ง %1$s รูปลงโทรศัพท์ของฉัน",
+    "trip_album_saving": "กำลังบันทึก %1$s จาก %2$s…",
+    "trip_album_saved_all": "รูปทั้ง %1$s รูปอยู่ในแกลเลอรีของโทรศัพท์คุณแล้ว",
+    "trip_album_saved_some": "บันทึกแล้ว %1$s จาก %2$s รูป ลองอีกครั้งสำหรับที่เหลือ"
   }
 }

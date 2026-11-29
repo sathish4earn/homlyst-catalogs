@@ -1,5 +1,5 @@
 {
-  "version": 56,
+  "version": 57,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "খুঁজুন",
@@ -2212,6 +2212,29 @@
     "trip_route_rest": "বাকি দিনের রুট",
     "trip_open_maps_link": "Google Maps লিংক খুলুন",
     "trip_today_button": "%1$s · দিন %2$s",
-    "trip_remove_place_q": "%1$s সরাবেন?"
+    "trip_remove_place_q": "%1$s সরাবেন?",
+    "trip_pages_title": "দিনের পাতা",
+    "trip_pages_write": "দিন %1$s-এর জন্য আমার পাতা লিখুন",
+    "trip_pages_edit": "বদলান",
+    "trip_pages_read_more": "আরও পড়ুন",
+    "trip_pages_editor_title": "আমার পাতা · দিন %1$s",
+    "trip_pages_editor_hint": "আপনার দিনের কথা লিখুন: কী দেখলেন, কী খেলেন আর সবচেয়ে কী ভালো লাগল। ট্রিপের সবাই এটা পড়তে পারবে।",
+    "trip_pages_placeholder": "আজ আমরা…",
+    "trip_pages_premium_more": "প্রিমিয়াম ট্রিপে আরও লম্বা পাতা লেখা যায়, %1$s অক্ষর পর্যন্ত।",
+    "trip_link_make": "ফটো লিংক শেয়ার করুন",
+    "trip_link_on": "ফটো লিংক চালু আছে · %1$s পর্যন্ত",
+    "trip_link_on_body": "লিংক থাকলে যে কেউ এই ট্রিপের ছবি দেখতে ও ডাউনলোড করতে পারবে, অ্যাপ ছাড়াও।",
+    "trip_link_share": "লিংক শেয়ার করুন",
+    "trip_link_off": "বন্ধ করুন",
+    "trip_link_share_text": "%1$s — আমাদের ট্রিপের ছবি। সব দেখুন আর ডাউনলোড করুন: %2$s",
+    "trip_link_premium_title": "ট্রিপের ছবি একটি লিংকে শেয়ার করুন",
+    "trip_link_premium_body": "ট্রিপের সব ছবির জন্য একটি লিংক: আত্মীয়রা যেকোনো ফোন বা ল্যাপটপে দেখে ডাউনলোড করতে পারবেন, HomLyst ছাড়াও। এটি প্রিমিয়াম, আর একজন প্রিমিয়াম সদস্য থাকলেই পুরো ট্রিপের জন্য খুলে যায়।",
+    "trip_album_save": "ফোনে সেভ করুন",
+    "trip_album_saved": "আপনার ফোনে সেভ হয়েছে",
+    "trip_album_save_failed": "সেভ করা গেল না। ইন্টারনেট দেখে আবার চেষ্টা করুন।",
+    "trip_album_save_all": "সব %1$s টি ছবি আমার ফোনে সেভ করুন",
+    "trip_album_saving": "%2$s-এর মধ্যে %1$s সেভ হচ্ছে…",
+    "trip_album_saved_all": "সব %1$s টি ছবি আপনার ফোনের গ্যালারিতে আছে",
+    "trip_album_saved_some": "%2$s-এর মধ্যে %1$s টি ছবি সেভ হয়েছে। বাকিগুলোর জন্য আবার চেষ্টা করুন।"
   }
 }

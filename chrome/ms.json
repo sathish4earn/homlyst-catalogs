@@ -1,5 +1,5 @@
 {
-  "version": 54,
+  "version": 55,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Cari",
@@ -2212,6 +2212,29 @@
     "trip_route_rest": "Laluan untuk baki hari",
     "trip_open_maps_link": "Buka pautan Google Maps",
     "trip_today_button": "%1$s · Hari %2$s",
-    "trip_remove_place_q": "Buang %1$s?"
+    "trip_remove_place_q": "Buang %1$s?",
+    "trip_pages_title": "Halaman hari",
+    "trip_pages_write": "Tulis halaman saya untuk Hari %1$s",
+    "trip_pages_edit": "Edit",
+    "trip_pages_read_more": "Baca lagi",
+    "trip_pages_editor_title": "Halaman saya · Hari %1$s",
+    "trip_pages_editor_hint": "Tulis tentang hari anda: apa yang dilihat, dimakan dan paling disukai. Semua orang dalam percutian boleh membacanya.",
+    "trip_pages_placeholder": "Hari ini kami…",
+    "trip_pages_premium_more": "Percutian Premium boleh menulis halaman lebih panjang, sehingga %1$s aksara.",
+    "trip_link_make": "Kongsi pautan foto",
+    "trip_link_on": "Pautan foto aktif · hingga %1$s",
+    "trip_link_on_body": "Sesiapa yang ada pautan boleh melihat dan memuat turun foto percutian ini, walaupun tanpa aplikasi.",
+    "trip_link_share": "Kongsi pautan",
+    "trip_link_off": "Matikan",
+    "trip_link_share_text": "%1$s — foto percutian kami. Lihat semua dan muat turun: %2$s",
+    "trip_link_premium_title": "Kongsi foto percutian dengan satu pautan",
+    "trip_link_premium_body": "Satu pautan untuk semua foto percutian: saudara-mara boleh melihat dan memuat turunnya di mana-mana telefon atau komputer riba, walaupun tanpa HomLyst. Ini Premium, dan seorang ahli Premium membukanya untuk seluruh percutian.",
+    "trip_album_save": "Simpan ke telefon",
+    "trip_album_saved": "Disimpan ke telefon anda",
+    "trip_album_save_failed": "Tidak dapat menyimpan. Semak internet dan cuba lagi.",
+    "trip_album_save_all": "Simpan semua %1$s foto ke telefon saya",
+    "trip_album_saving": "Menyimpan %1$s daripada %2$s…",
+    "trip_album_saved_all": "Semua %1$s foto ada dalam galeri telefon anda",
+    "trip_album_saved_some": "%1$s daripada %2$s foto disimpan. Cuba lagi untuk selebihnya."
   }
 }
