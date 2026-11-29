@@ -1,5 +1,5 @@
 {
-  "version": 54,
+  "version": 55,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Buscar",
@@ -2212,6 +2212,29 @@
     "trip_route_rest": "Rota para o resto do dia",
     "trip_open_maps_link": "Abrir o link do Google Maps",
     "trip_today_button": "%1$s · Dia %2$s",
-    "trip_remove_place_q": "Remover %1$s?"
+    "trip_remove_place_q": "Remover %1$s?",
+    "trip_pages_title": "Páginas do dia",
+    "trip_pages_write": "Escrever minha página do dia %1$s",
+    "trip_pages_edit": "Editar",
+    "trip_pages_read_more": "Ler mais",
+    "trip_pages_editor_title": "Minha página · Dia %1$s",
+    "trip_pages_editor_hint": "Escreva sobre o seu dia: o que viu, comeu e mais gostou. Todos da viagem podem ler.",
+    "trip_pages_placeholder": "Hoje nós…",
+    "trip_pages_premium_more": "Viagens Premium permitem páginas maiores, de até %1$s caracteres.",
+    "trip_link_make": "Compartilhar link das fotos",
+    "trip_link_on": "O link das fotos está ativo · até %1$s",
+    "trip_link_on_body": "Qualquer pessoa com o link pode ver e baixar as fotos desta viagem, mesmo sem o app.",
+    "trip_link_share": "Compartilhar link",
+    "trip_link_off": "Desativar",
+    "trip_link_share_text": "%1$s — as fotos da nossa viagem. Veja todas e baixe: %2$s",
+    "trip_link_premium_title": "Compartilhe as fotos da viagem com um link",
+    "trip_link_premium_body": "Um só link para todas as fotos da viagem: a família pode ver e baixar em qualquer celular ou computador, mesmo sem o HomLyst. É Premium, e um membro Premium libera para a viagem toda.",
+    "trip_album_save": "Salvar no celular",
+    "trip_album_saved": "Salva no seu celular",
+    "trip_album_save_failed": "Não foi possível salvar. Verifique a internet e tente de novo.",
+    "trip_album_save_all": "Salvar as %1$s fotos no meu celular",
+    "trip_album_saving": "Salvando %1$s de %2$s…",
+    "trip_album_saved_all": "As %1$s fotos estão na galeria do seu celular",
+    "trip_album_saved_some": "%1$s de %2$s fotos salvas. Tente de novo para as outras."
   }
 }

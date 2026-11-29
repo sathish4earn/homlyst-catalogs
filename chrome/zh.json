@@ -1,5 +1,5 @@
 {
-  "version": 54,
+  "version": 55,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "搜索",
@@ -2212,6 +2212,29 @@
     "trip_route_rest": "当天剩余路线",
     "trip_open_maps_link": "打开 Google 地图链接",
     "trip_today_button": "%1$s · 第 %2$s 天",
-    "trip_remove_place_q": "移除 %1$s？"
+    "trip_remove_place_q": "移除 %1$s？",
+    "trip_pages_title": "每日手记",
+    "trip_pages_write": "写下我第 %1$s 天的手记",
+    "trip_pages_edit": "编辑",
+    "trip_pages_read_more": "展开阅读",
+    "trip_pages_editor_title": "我的手记 · 第 %1$s 天",
+    "trip_pages_editor_hint": "写写你的这一天：看到了什么、吃了什么、最喜欢什么。旅行中的每个人都能看到。",
+    "trip_pages_placeholder": "今天我们……",
+    "trip_pages_premium_more": "高级版旅行可以写更长的手记，最多 %1$s 个字。",
+    "trip_link_make": "分享照片链接",
+    "trip_link_on": "照片链接已开启 · 有效至 %1$s",
+    "trip_link_on_body": "任何拿到链接的人都能查看和下载这次旅行的照片，不用装应用也可以。",
+    "trip_link_share": "分享链接",
+    "trip_link_off": "关闭",
+    "trip_link_share_text": "%1$s — 我们的旅行照片。全部查看并下载：%2$s",
+    "trip_link_premium_title": "用一个链接分享旅行照片",
+    "trip_link_premium_body": "为所有旅行照片生成一个链接：亲戚可以在任何手机或电脑上查看和下载，不用 HomLyst 也可以。这是高级版功能，只要有一位高级版成员，整个旅行都能使用。",
+    "trip_album_save": "保存到手机",
+    "trip_album_saved": "已保存到你的手机",
+    "trip_album_save_failed": "无法保存。请检查网络后重试。",
+    "trip_album_save_all": "将全部 %1$s 张照片保存到我的手机",
+    "trip_album_saving": "正在保存 %1$s / %2$s……",
+    "trip_album_saved_all": "全部 %1$s 张照片已在你的手机相册中",
+    "trip_album_saved_some": "已保存 %1$s / %2$s 张照片。请重试保存其余照片。"
   }
 }

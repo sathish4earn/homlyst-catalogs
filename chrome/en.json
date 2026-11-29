@@ -1,5 +1,5 @@
 {
-  "version": 55,
+  "version": 56,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Search",
@@ -2212,6 +2212,29 @@
     "trip_route_rest": "Route for the rest of the day",
     "trip_open_maps_link": "Open the Google Maps link",
     "trip_today_button": "%1$s · Day %2$s",
-    "trip_remove_place_q": "Remove %1$s?"
+    "trip_remove_place_q": "Remove %1$s?",
+    "trip_pages_title": "Day pages",
+    "trip_pages_write": "Write my page for Day %1$s",
+    "trip_pages_edit": "Edit",
+    "trip_pages_read_more": "Read more",
+    "trip_pages_editor_title": "My page · Day %1$s",
+    "trip_pages_editor_hint": "Write about your day: what you saw, ate and liked most. Everyone in the trip can read it.",
+    "trip_pages_placeholder": "Today we…",
+    "trip_pages_premium_more": "Premium trips can write longer pages, up to %1$s characters.",
+    "trip_link_make": "Share a photo link",
+    "trip_link_on": "Photo link is on · until %1$s",
+    "trip_link_on_body": "Anyone with the link can see and download this trip's photos, even without the app.",
+    "trip_link_share": "Share link",
+    "trip_link_off": "Switch off",
+    "trip_link_share_text": "%1$s — our trip photos. See them all and download: %2$s",
+    "trip_link_premium_title": "Share the trip photos with a link",
+    "trip_link_premium_body": "Make one link for all the trip photos: relatives can see and download them on any phone or laptop, even without HomLyst. It's Premium, and one Premium member unlocks it for the whole trip.",
+    "trip_album_save": "Save to phone",
+    "trip_album_saved": "Saved to your phone",
+    "trip_album_save_failed": "Couldn't save. Check your internet and try again.",
+    "trip_album_save_all": "Save all %1$s photos to my phone",
+    "trip_album_saving": "Saving %1$s of %2$s…",
+    "trip_album_saved_all": "All %1$s photos are in your phone's gallery",
+    "trip_album_saved_some": "%1$s of %2$s photos saved. Try again for the rest."
   }
 }

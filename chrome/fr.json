@@ -1,5 +1,5 @@
 {
-  "version": 54,
+  "version": 55,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Rechercher",
@@ -2212,6 +2212,29 @@
     "trip_route_rest": "Itinéraire pour le reste de la journée",
     "trip_open_maps_link": "Ouvrir le lien Google Maps",
     "trip_today_button": "%1$s · Jour %2$s",
-    "trip_remove_place_q": "Retirer %1$s ?"
+    "trip_remove_place_q": "Retirer %1$s ?",
+    "trip_pages_title": "Pages du jour",
+    "trip_pages_write": "Écrire ma page du jour %1$s",
+    "trip_pages_edit": "Modifier",
+    "trip_pages_read_more": "Lire la suite",
+    "trip_pages_editor_title": "Ma page · Jour %1$s",
+    "trip_pages_editor_hint": "Raconte ta journée : ce que tu as vu, mangé et ce que tu as préféré. Tout le monde dans le voyage peut la lire.",
+    "trip_pages_placeholder": "Aujourd'hui, on…",
+    "trip_pages_premium_more": "Les voyages Premium permettent des pages plus longues, jusqu'à %1$s caractères.",
+    "trip_link_make": "Partager un lien photos",
+    "trip_link_on": "Le lien photos est actif · jusqu'au %1$s",
+    "trip_link_on_body": "Toute personne ayant le lien peut voir et télécharger les photos de ce voyage, même sans l'application.",
+    "trip_link_share": "Partager le lien",
+    "trip_link_off": "Désactiver",
+    "trip_link_share_text": "%1$s — les photos de notre voyage. Voir et tout télécharger : %2$s",
+    "trip_link_premium_title": "Partagez les photos du voyage avec un lien",
+    "trip_link_premium_body": "Un seul lien pour toutes les photos du voyage : la famille peut les voir et les télécharger sur n'importe quel téléphone ou ordinateur, même sans HomLyst. C'est Premium, et un seul membre Premium le débloque pour tout le voyage.",
+    "trip_album_save": "Enregistrer sur le téléphone",
+    "trip_album_saved": "Enregistrée sur votre téléphone",
+    "trip_album_save_failed": "Impossible d'enregistrer. Vérifiez votre connexion et réessayez.",
+    "trip_album_save_all": "Enregistrer les %1$s photos sur mon téléphone",
+    "trip_album_saving": "Enregistrement %1$s sur %2$s…",
+    "trip_album_saved_all": "Les %1$s photos sont dans la galerie de votre téléphone",
+    "trip_album_saved_some": "%1$s photos sur %2$s enregistrées. Réessayez pour les autres."
   }
 }

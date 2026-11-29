@@ -1,5 +1,5 @@
 {
-  "version": 54,
+  "version": 55,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Cari",
@@ -2212,6 +2212,29 @@
     "trip_route_rest": "Rute untuk sisa hari",
     "trip_open_maps_link": "Buka tautan Google Maps",
     "trip_today_button": "%1$s · Hari %2$s",
-    "trip_remove_place_q": "Hapus %1$s?"
+    "trip_remove_place_q": "Hapus %1$s?",
+    "trip_pages_title": "Halaman hari",
+    "trip_pages_write": "Tulis halamanku untuk Hari %1$s",
+    "trip_pages_edit": "Ubah",
+    "trip_pages_read_more": "Baca selengkapnya",
+    "trip_pages_editor_title": "Halamanku · Hari %1$s",
+    "trip_pages_editor_hint": "Tulis tentang harimu: apa yang kamu lihat, makan, dan paling kamu suka. Semua orang di liburan ini bisa membacanya.",
+    "trip_pages_placeholder": "Hari ini kami…",
+    "trip_pages_premium_more": "Liburan Premium bisa menulis halaman lebih panjang, hingga %1$s karakter.",
+    "trip_link_make": "Bagikan tautan foto",
+    "trip_link_on": "Tautan foto aktif · sampai %1$s",
+    "trip_link_on_body": "Siapa pun yang punya tautan bisa melihat dan mengunduh foto liburan ini, bahkan tanpa aplikasi.",
+    "trip_link_share": "Bagikan tautan",
+    "trip_link_off": "Matikan",
+    "trip_link_share_text": "%1$s — foto liburan kami. Lihat semua dan unduh: %2$s",
+    "trip_link_premium_title": "Bagikan foto liburan dengan satu tautan",
+    "trip_link_premium_body": "Satu tautan untuk semua foto liburan: kerabat bisa melihat dan mengunduhnya di ponsel atau laptop apa pun, bahkan tanpa HomLyst. Ini Premium, dan satu anggota Premium membukanya untuk seluruh liburan.",
+    "trip_album_save": "Simpan ke ponsel",
+    "trip_album_saved": "Tersimpan di ponselmu",
+    "trip_album_save_failed": "Tidak bisa menyimpan. Periksa internet dan coba lagi.",
+    "trip_album_save_all": "Simpan semua %1$s foto ke ponselku",
+    "trip_album_saving": "Menyimpan %1$s dari %2$s…",
+    "trip_album_saved_all": "Semua %1$s foto ada di galeri ponselmu",
+    "trip_album_saved_some": "%1$s dari %2$s foto tersimpan. Coba lagi untuk sisanya."
   }
 }

@@ -1,5 +1,5 @@
 {
-  "version": 56,
+  "version": 57,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "खोजें",
@@ -2212,6 +2212,29 @@
     "trip_route_rest": "बाकी दिन का रूट",
     "trip_open_maps_link": "Google Maps लिंक खोलें",
     "trip_today_button": "%1$s · दिन %2$s",
-    "trip_remove_place_q": "%1$s हटाएँ?"
+    "trip_remove_place_q": "%1$s हटाएँ?",
+    "trip_pages_title": "दिन के पन्ने",
+    "trip_pages_write": "दिन %1$s का मेरा पन्ना लिखें",
+    "trip_pages_edit": "बदलें",
+    "trip_pages_read_more": "और पढ़ें",
+    "trip_pages_editor_title": "मेरा पन्ना · दिन %1$s",
+    "trip_pages_editor_hint": "अपने दिन के बारे में लिखें: क्या देखा, क्या खाया और सबसे अच्छा क्या लगा। ट्रिप में सब इसे पढ़ सकते हैं।",
+    "trip_pages_placeholder": "आज हमने…",
+    "trip_pages_premium_more": "प्रीमियम ट्रिप में लंबे पन्ने लिख सकते हैं, %1$s अक्षरों तक।",
+    "trip_link_make": "फ़ोटो लिंक शेयर करें",
+    "trip_link_on": "फ़ोटो लिंक चालू है · %1$s तक",
+    "trip_link_on_body": "लिंक वाला कोई भी इस ट्रिप की फ़ोटो देख और डाउनलोड कर सकता है, ऐप के बिना भी।",
+    "trip_link_share": "लिंक शेयर करें",
+    "trip_link_off": "बंद करें",
+    "trip_link_share_text": "%1$s — हमारी ट्रिप की फ़ोटो। सब देखें और डाउनलोड करें: %2$s",
+    "trip_link_premium_title": "ट्रिप की फ़ोटो एक लिंक से शेयर करें",
+    "trip_link_premium_body": "ट्रिप की सारी फ़ोटो के लिए एक लिंक बनाएँ: रिश्तेदार किसी भी फ़ोन या लैपटॉप पर उन्हें देख और डाउनलोड कर सकते हैं, HomLyst के बिना भी। यह प्रीमियम है, और एक प्रीमियम सदस्य पूरी ट्रिप के लिए इसे खोल देता है।",
+    "trip_album_save": "फ़ोन में सेव करें",
+    "trip_album_saved": "आपके फ़ोन में सेव हो गई",
+    "trip_album_save_failed": "सेव नहीं हो सका। इंटरनेट जाँचें और फिर कोशिश करें।",
+    "trip_album_save_all": "सभी %1$s फ़ोटो मेरे फ़ोन में सेव करें",
+    "trip_album_saving": "%2$s में से %1$s सेव हो रही हैं…",
+    "trip_album_saved_all": "सभी %1$s फ़ोटो आपके फ़ोन की गैलरी में हैं",
+    "trip_album_saved_some": "%2$s में से %1$s फ़ोटो सेव हुईं। बाकी के लिए फिर कोशिश करें।"
   }
 }

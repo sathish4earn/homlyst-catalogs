@@ -1,5 +1,5 @@
 {
-  "version": 54,
+  "version": 55,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Buscar",
@@ -2212,6 +2212,29 @@
     "trip_route_rest": "Ruta para el resto del día",
     "trip_open_maps_link": "Abrir el enlace de Google Maps",
     "trip_today_button": "%1$s · Día %2$s",
-    "trip_remove_place_q": "¿Quitar %1$s?"
+    "trip_remove_place_q": "¿Quitar %1$s?",
+    "trip_pages_title": "Páginas del día",
+    "trip_pages_write": "Escribir mi página del día %1$s",
+    "trip_pages_edit": "Editar",
+    "trip_pages_read_more": "Leer más",
+    "trip_pages_editor_title": "Mi página · Día %1$s",
+    "trip_pages_editor_hint": "Escribe sobre tu día: qué viste, qué comiste y qué te gustó más. Todos los del viaje pueden leerla.",
+    "trip_pages_placeholder": "Hoy nosotros…",
+    "trip_pages_premium_more": "Los viajes Premium permiten páginas más largas, de hasta %1$s caracteres.",
+    "trip_link_make": "Compartir un enlace de fotos",
+    "trip_link_on": "El enlace de fotos está activo · hasta el %1$s",
+    "trip_link_on_body": "Cualquiera con el enlace puede ver y descargar las fotos de este viaje, incluso sin la app.",
+    "trip_link_share": "Compartir enlace",
+    "trip_link_off": "Desactivar",
+    "trip_link_share_text": "%1$s — las fotos de nuestro viaje. Míralas todas y descárgalas: %2$s",
+    "trip_link_premium_title": "Comparte las fotos del viaje con un enlace",
+    "trip_link_premium_body": "Crea un solo enlace para todas las fotos del viaje: la familia puede verlas y descargarlas en cualquier móvil u ordenador, incluso sin HomLyst. Es Premium, y un solo miembro Premium lo desbloquea para todo el viaje.",
+    "trip_album_save": "Guardar en el móvil",
+    "trip_album_saved": "Guardada en tu móvil",
+    "trip_album_save_failed": "No se pudo guardar. Revisa la conexión e inténtalo de nuevo.",
+    "trip_album_save_all": "Guardar las %1$s fotos en mi móvil",
+    "trip_album_saving": "Guardando %1$s de %2$s…",
+    "trip_album_saved_all": "Las %1$s fotos están en la galería de tu móvil",
+    "trip_album_saved_some": "Se guardaron %1$s de %2$s fotos. Inténtalo de nuevo para las demás."
   }
 }

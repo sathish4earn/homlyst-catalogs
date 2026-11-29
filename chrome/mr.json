@@ -1,5 +1,5 @@
 {
-  "version": 56,
+  "version": 57,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "शोधा",
@@ -2212,6 +2212,29 @@
     "trip_route_rest": "उरलेल्या दिवसाचा मार्ग",
     "trip_open_maps_link": "Google Maps लिंक उघडा",
     "trip_today_button": "%1$s · दिवस %2$s",
-    "trip_remove_place_q": "%1$s काढायचे?"
+    "trip_remove_place_q": "%1$s काढायचे?",
+    "trip_pages_title": "दिवसाची पाने",
+    "trip_pages_write": "दिवस %1$s साठी माझे पान लिहा",
+    "trip_pages_edit": "बदला",
+    "trip_pages_read_more": "अजून वाचा",
+    "trip_pages_editor_title": "माझे पान · दिवस %1$s",
+    "trip_pages_editor_hint": "तुमच्या दिवसाबद्दल लिहा: काय पाहिले, काय खाल्ले आणि सर्वात जास्त काय आवडले. ट्रिपमधील सगळे हे वाचू शकतात.",
+    "trip_pages_placeholder": "आज आम्ही…",
+    "trip_pages_premium_more": "प्रीमियम ट्रिपमध्ये मोठी पाने लिहिता येतात, %1$s अक्षरांपर्यंत.",
+    "trip_link_make": "फोटो लिंक शेअर करा",
+    "trip_link_on": "फोटो लिंक चालू आहे · %1$s पर्यंत",
+    "trip_link_on_body": "लिंक असलेले कोणीही या ट्रिपचे फोटो पाहू आणि डाउनलोड करू शकतात, अ‍ॅपशिवायही.",
+    "trip_link_share": "लिंक शेअर करा",
+    "trip_link_off": "बंद करा",
+    "trip_link_share_text": "%1$s — आमच्या ट्रिपचे फोटो. सगळे पाहा आणि डाउनलोड करा: %2$s",
+    "trip_link_premium_title": "ट्रिपचे फोटो एका लिंकने शेअर करा",
+    "trip_link_premium_body": "ट्रिपच्या सगळ्या फोटोंसाठी एक लिंक बनवा: नातेवाईक कोणत्याही फोन किंवा लॅपटॉपवर ते पाहू आणि डाउनलोड करू शकतात, HomLyst शिवायही. हे प्रीमियम आहे, आणि एक प्रीमियम सदस्य संपूर्ण ट्रिपसाठी ते उघडतो.",
+    "trip_album_save": "फोनमध्ये सेव्ह करा",
+    "trip_album_saved": "तुमच्या फोनमध्ये सेव्ह झाला",
+    "trip_album_save_failed": "सेव्ह झाले नाही. इंटरनेट तपासा आणि पुन्हा प्रयत्न करा.",
+    "trip_album_save_all": "सर्व %1$s फोटो माझ्या फोनमध्ये सेव्ह करा",
+    "trip_album_saving": "%2$s पैकी %1$s सेव्ह होत आहेत…",
+    "trip_album_saved_all": "सर्व %1$s फोटो तुमच्या फोनच्या गॅलरीत आहेत",
+    "trip_album_saved_some": "%2$s पैकी %1$s फोटो सेव्ह झाले. बाकीच्यांसाठी पुन्हा प्रयत्न करा."
   }
 }
