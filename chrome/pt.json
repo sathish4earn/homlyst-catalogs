@@ -1,5 +1,5 @@
 {
-  "version": 56,
+  "version": 57,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Buscar",
@@ -1747,7 +1747,7 @@
     "steps_title": "Passos em família",
     "steps_hero_title": "Caminhem juntos em família",
     "steps_hero_body": "Veja seus passos diários e, se quiser, compartilhe com sua família.",
-    "steps_iphone_soon": "Veja aqui os passos da sua família. Compartilhar passos pelo iPhone chega em breve.",
+    "steps_iphone_soon": "Veja aqui os passos da sua família e incentive-os.",
     "steps_today": "%1$s passos hoje",
     "steps_km": "≈ %1$s km",
     "steps_get_hc": "Obter o Health Connect",
