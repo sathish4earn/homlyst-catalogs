@@ -1,5 +1,5 @@
 {
-  "version": 55,
+  "version": 56,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "搜索",
@@ -2232,6 +2232,7 @@
     "trip_album_save": "保存到手机",
     "trip_album_saved": "已保存到你的手机",
     "trip_album_save_failed": "无法保存。请检查网络后重试。",
+    "trip_album_save_no_access": "HomLyst 无法添加到你的照片。请在“设置”中允许，然后重试。",
     "trip_album_save_all": "将全部 %1$s 张照片保存到我的手机",
     "trip_album_saving": "正在保存 %1$s / %2$s……",
     "trip_album_saved_all": "全部 %1$s 张照片已在你的手机相册中",

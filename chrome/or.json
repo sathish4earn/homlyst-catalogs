@@ -1,5 +1,5 @@
 {
-  "version": 55,
+  "version": 56,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ଖୋଜନ୍ତୁ",
@@ -2232,6 +2232,7 @@
     "trip_album_save": "ଫୋନ୍‌ରେ ସେଭ୍ କରନ୍ତୁ",
     "trip_album_saved": "ଆପଣଙ୍କ ଫୋନ୍‌ରେ ସେଭ୍ ହେଲା",
     "trip_album_save_failed": "ସେଭ୍ ହୋଇପାରିଲା ନାହିଁ। ଇଣ୍ଟରନେଟ୍ ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
+    "trip_album_save_no_access": "HomLyst ଆପଣଙ୍କ Photosରେ ଯୋଡ଼ି ପାରୁନାହିଁ। Settingsରେ ଅନୁମତି ଦିଅନ୍ତୁ, ତାପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
     "trip_album_save_all": "ସବୁ %1$s ଫଟୋ ମୋ ଫୋନ୍‌ରେ ସେଭ୍ କରନ୍ତୁ",
     "trip_album_saving": "%2$s ରୁ %1$s ସେଭ୍ ହେଉଛି…",
     "trip_album_saved_all": "ସବୁ %1$s ଫଟୋ ଆପଣଙ୍କ ଫୋନ୍ ଗ୍ୟାଲେରୀରେ ଅଛି",

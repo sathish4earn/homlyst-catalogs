@@ -1,5 +1,5 @@
 {
-  "version": 57,
+  "version": 58,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ಹುಡುಕಿ",
@@ -2232,6 +2232,7 @@
     "trip_album_save": "ಫೋನ್‌ಗೆ ಉಳಿಸಿ",
     "trip_album_saved": "ನಿಮ್ಮ ಫೋನ್‌ಗೆ ಉಳಿಸಲಾಗಿದೆ",
     "trip_album_save_failed": "ಉಳಿಸಲಾಗಲಿಲ್ಲ. ಇಂಟರ್ನೆಟ್ ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "trip_album_save_no_access": "HomLyst ನಿಮ್ಮ Photosಗೆ ಸೇರಿಸಲು ಆಗುತ್ತಿಲ್ಲ. Settingsನಲ್ಲಿ ಅನುಮತಿ ನೀಡಿ, ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
     "trip_album_save_all": "ಎಲ್ಲಾ %1$s ಫೋಟೋಗಳನ್ನು ನನ್ನ ಫೋನ್‌ಗೆ ಉಳಿಸಿ",
     "trip_album_saving": "%2$s ರಲ್ಲಿ %1$s ಉಳಿಸಲಾಗುತ್ತಿದೆ…",
     "trip_album_saved_all": "ಎಲ್ಲಾ %1$s ಫೋಟೋಗಳು ನಿಮ್ಮ ಫೋನ್ ಗ್ಯಾಲರಿಯಲ್ಲಿವೆ",

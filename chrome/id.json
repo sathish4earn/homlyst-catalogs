@@ -1,5 +1,5 @@
 {
-  "version": 55,
+  "version": 56,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Cari",
@@ -2232,6 +2232,7 @@
     "trip_album_save": "Simpan ke ponsel",
     "trip_album_saved": "Tersimpan di ponselmu",
     "trip_album_save_failed": "Tidak bisa menyimpan. Periksa internet dan coba lagi.",
+    "trip_album_save_no_access": "HomLyst tidak bisa menambahkan ke Foto. Izinkan di Pengaturan, lalu coba lagi.",
     "trip_album_save_all": "Simpan semua %1$s foto ke ponselku",
     "trip_album_saving": "Menyimpan %1$s dari %2$s…",
     "trip_album_saved_all": "Semua %1$s foto ada di galeri ponselmu",

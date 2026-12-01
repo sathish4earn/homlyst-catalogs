@@ -1,5 +1,5 @@
 {
-  "version": 55,
+  "version": 56,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Tìm kiếm",
@@ -2232,6 +2232,7 @@
     "trip_album_save": "Lưu vào điện thoại",
     "trip_album_saved": "Đã lưu vào điện thoại của bạn",
     "trip_album_save_failed": "Không lưu được. Kiểm tra internet rồi thử lại.",
+    "trip_album_save_no_access": "HomLyst không thể thêm vào Ảnh của bạn. Hãy cho phép trong Cài đặt rồi thử lại.",
     "trip_album_save_all": "Lưu cả %1$s ảnh vào điện thoại của tôi",
     "trip_album_saving": "Đang lưu %1$s/%2$s…",
     "trip_album_saved_all": "Cả %1$s ảnh đã có trong thư viện ảnh của bạn",

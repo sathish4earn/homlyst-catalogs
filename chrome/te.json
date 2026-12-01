@@ -1,5 +1,5 @@
 {
-  "version": 57,
+  "version": 58,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "వెతకు",
@@ -2232,6 +2232,7 @@
     "trip_album_save": "ఫోన్‌లో సేవ్ చేయండి",
     "trip_album_saved": "మీ ఫోన్‌లో సేవ్ అయింది",
     "trip_album_save_failed": "సేవ్ కాలేదు. ఇంటర్నెట్ చూసి మళ్లీ ప్రయత్నించండి.",
+    "trip_album_save_no_access": "HomLyst మీ Photosలో జోడించలేకపోతోంది. Settingsలో అనుమతి ఇచ్చి, మళ్ళీ ప్రయత్నించండి.",
     "trip_album_save_all": "అన్ని %1$s ఫోటోలను నా ఫోన్‌లో సేవ్ చేయండి",
     "trip_album_saving": "%2$s లో %1$s సేవ్ అవుతున్నాయి…",
     "trip_album_saved_all": "అన్ని %1$s ఫోటోలు మీ ఫోన్ గ్యాలరీలో ఉన్నాయి",

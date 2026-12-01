@@ -1,5 +1,5 @@
 {
-  "version": 55,
+  "version": 56,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Buscar",
@@ -2232,6 +2232,7 @@
     "trip_album_save": "Salvar no celular",
     "trip_album_saved": "Salva no seu celular",
     "trip_album_save_failed": "Não foi possível salvar. Verifique a internet e tente de novo.",
+    "trip_album_save_no_access": "O HomLyst não consegue adicionar às suas Fotos. Permita em Ajustes e tente de novo.",
     "trip_album_save_all": "Salvar as %1$s fotos no meu celular",
     "trip_album_saving": "Salvando %1$s de %2$s…",
     "trip_album_saved_all": "As %1$s fotos estão na galeria do seu celular",
