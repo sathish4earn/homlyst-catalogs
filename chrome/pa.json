@@ -1,5 +1,5 @@
 {
-  "version": 55,
+  "version": 56,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ਖੋਜੋ",
@@ -2232,6 +2232,7 @@
     "trip_album_save": "ਫ਼ੋਨ ਵਿੱਚ ਸੇਵ ਕਰੋ",
     "trip_album_saved": "ਤੁਹਾਡੇ ਫ਼ੋਨ ਵਿੱਚ ਸੇਵ ਹੋ ਗਈ",
     "trip_album_save_failed": "ਸੇਵ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਇੰਟਰਨੈੱਟ ਜਾਂਚੋ ਅਤੇ ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+    "trip_album_save_no_access": "HomLyst ਤੁਹਾਡੀਆਂ Photos ਵਿੱਚ ਨਹੀਂ ਜੋੜ ਸਕਦਾ। Settings ਵਿੱਚ ਇਜਾਜ਼ਤ ਦਿਓ, ਫਿਰ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
     "trip_album_save_all": "ਸਾਰੀਆਂ %1$s ਫ਼ੋਟੋਆਂ ਮੇਰੇ ਫ਼ੋਨ ਵਿੱਚ ਸੇਵ ਕਰੋ",
     "trip_album_saving": "%2$s ਵਿੱਚੋਂ %1$s ਸੇਵ ਹੋ ਰਹੀਆਂ ਹਨ…",
     "trip_album_saved_all": "ਸਾਰੀਆਂ %1$s ਫ਼ੋਟੋਆਂ ਤੁਹਾਡੇ ਫ਼ੋਨ ਦੀ ਗੈਲਰੀ ਵਿੱਚ ਹਨ",

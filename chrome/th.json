@@ -1,5 +1,5 @@
 {
-  "version": 55,
+  "version": 56,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ค้นหา",
@@ -2232,6 +2232,7 @@
     "trip_album_save": "บันทึกลงโทรศัพท์",
     "trip_album_saved": "บันทึกลงโทรศัพท์แล้ว",
     "trip_album_save_failed": "บันทึกไม่ได้ ตรวจสอบอินเทอร์เน็ตแล้วลองอีกครั้ง",
+    "trip_album_save_no_access": "HomLyst เพิ่มลงในรูปภาพของคุณไม่ได้ อนุญาตในการตั้งค่า แล้วลองอีกครั้ง",
     "trip_album_save_all": "บันทึกรูปทั้ง %1$s รูปลงโทรศัพท์ของฉัน",
     "trip_album_saving": "กำลังบันทึก %1$s จาก %2$s…",
     "trip_album_saved_all": "รูปทั้ง %1$s รูปอยู่ในแกลเลอรีของโทรศัพท์คุณแล้ว",

@@ -1,5 +1,5 @@
 {
-  "version": 56,
+  "version": 57,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Search",
@@ -2232,6 +2232,7 @@
     "trip_album_save": "Save to phone",
     "trip_album_saved": "Saved to your phone",
     "trip_album_save_failed": "Couldn't save. Check your internet and try again.",
+    "trip_album_save_no_access": "HomLyst can't add to your Photos. Allow it in Settings, then try again.",
     "trip_album_save_all": "Save all %1$s photos to my phone",
     "trip_album_saving": "Saving %1$s of %2$s…",
     "trip_album_saved_all": "All %1$s photos are in your phone's gallery",

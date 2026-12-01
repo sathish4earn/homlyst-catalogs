@@ -1,5 +1,5 @@
 {
-  "version": 55,
+  "version": 56,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Buscar",
@@ -2232,6 +2232,7 @@
     "trip_album_save": "Guardar en el móvil",
     "trip_album_saved": "Guardada en tu móvil",
     "trip_album_save_failed": "No se pudo guardar. Revisa la conexión e inténtalo de nuevo.",
+    "trip_album_save_no_access": "HomLyst no puede añadir a tus Fotos. Permítelo en Ajustes y vuelve a intentarlo.",
     "trip_album_save_all": "Guardar las %1$s fotos en mi móvil",
     "trip_album_saving": "Guardando %1$s de %2$s…",
     "trip_album_saved_all": "Las %1$s fotos están en la galería de tu móvil",
