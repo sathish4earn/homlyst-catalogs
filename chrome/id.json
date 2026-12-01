@@ -1,5 +1,5 @@
 {
-  "version": 56,
+  "version": 57,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Cari",
@@ -1747,7 +1747,7 @@
     "steps_title": "Langkah Keluarga",
     "steps_hero_title": "Jalan bersama sebagai keluarga",
     "steps_hero_body": "Lihat langkah harian Anda dan, jika mau, bagikan dengan keluarga.",
-    "steps_iphone_soon": "Lihat langkah keluarga di sini. Berbagi langkah dari iPhone segera hadir.",
+    "steps_iphone_soon": "Lihat langkah keluarga di sini dan beri mereka semangat.",
     "steps_today": "%1$s langkah hari ini",
     "steps_km": "≈ %1$s km",
     "steps_get_hc": "Dapatkan Health Connect",

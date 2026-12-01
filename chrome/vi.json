@@ -1,5 +1,5 @@
 {
-  "version": 56,
+  "version": 57,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Tìm kiếm",
@@ -1747,7 +1747,7 @@
     "steps_title": "Bước chân gia đình",
     "steps_hero_title": "Cùng nhau đi bộ cả nhà",
     "steps_hero_body": "Xem số bước mỗi ngày của bạn và, nếu muốn, chia sẻ với gia đình.",
-    "steps_iphone_soon": "Xem số bước của gia đình ở đây. Chia sẻ từ iPhone sắp có.",
+    "steps_iphone_soon": "Xem số bước của gia đình ở đây và cổ vũ họ.",
     "steps_today": "Hôm nay %1$s bước",
     "steps_km": "≈ %1$s km",
     "steps_get_hc": "Tải Health Connect",

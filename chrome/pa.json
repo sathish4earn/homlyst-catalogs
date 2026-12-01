@@ -1,5 +1,5 @@
 {
-  "version": 56,
+  "version": 57,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ਖੋਜੋ",
@@ -1747,7 +1747,7 @@
     "steps_title": "ਫੈਮਿਲੀ ਸਟੈਪਸ",
     "steps_hero_title": "ਪਰਿਵਾਰ ਨਾਲ ਚੱਲੋ",
     "steps_hero_body": "ਆਪਣੇ ਰੋਜ਼ਾਨਾ ਕਦਮ ਵੇਖੋ, ਚਾਹੋ ਤਾਂ ਪਰਿਵਾਰ ਨਾਲ ਸਾਂਝੇ ਕਰੋ।",
-    "steps_iphone_soon": "ਪਰਿਵਾਰ ਦੇ ਕਦਮ ਇੱਥੇ ਵੇਖੋ। iPhone ਤੋਂ ਸਾਂਝਾ ਕਰਨਾ ਜਲਦੀ ਆ ਰਿਹਾ ਹੈ।",
+    "steps_iphone_soon": "ਪਰਿਵਾਰ ਦੇ ਕਦਮ ਇੱਥੇ ਵੇਖੋ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਹੌਸਲਾ ਵਧਾਓ।",
     "steps_today": "ਅੱਜ %1$s ਕਦਮ",
     "steps_km": "≈ %1$s ਕਿਮੀ",
     "steps_get_hc": "Health Connect ਲਵੋ",
