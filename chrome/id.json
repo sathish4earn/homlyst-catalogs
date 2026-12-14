@@ -1,5 +1,5 @@
 {
-  "version": 58,
+  "version": 59,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Cari",
@@ -2312,6 +2312,7 @@
     "cf_send": "Kirim",
     "cf_delete": "Hapus",
     "cf_close": "Tutup",
-    "cf_button": "Lingkaran Keluarga"
+    "cf_button": "Lingkaran Keluarga",
+    "cf_coming_soon": "Segera hadir: ajak keluarga teman dan kerabat ke Lingkaran Keluarga Anda. Mengobrol bersama, berbagi kabar, dan rencanakan pertemuan."
   }
 }

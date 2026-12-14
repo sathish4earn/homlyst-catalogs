@@ -1,5 +1,5 @@
 {
-  "version": 58,
+  "version": 59,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Tìm kiếm",
@@ -2312,6 +2312,7 @@
     "cf_send": "Gửi",
     "cf_delete": "Xóa",
     "cf_close": "Đóng",
-    "cf_button": "Vòng tròn gia đình"
+    "cf_button": "Vòng tròn gia đình",
+    "cf_coming_soon": "Sắp ra mắt: đưa gia đình của bạn bè và người thân vào Vòng tròn gia đình của bạn. Cùng trò chuyện, chia sẻ tin tức và hẹn gặp mặt."
   }
 }
