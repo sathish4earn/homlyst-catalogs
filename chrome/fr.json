@@ -1,5 +1,5 @@
 {
-  "version": 58,
+  "version": 59,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Rechercher",
@@ -2312,6 +2312,7 @@
     "cf_send": "Envoyer",
     "cf_delete": "Supprimer",
     "cf_close": "Fermer",
-    "cf_button": "Cercle Familial"
+    "cf_button": "Cercle Familial",
+    "cf_coming_soon": "Bientôt disponible : faites entrer les familles de vos amis et proches dans votre Cercle Familial. Discutez ensemble, partagez des nouvelles et organisez des retrouvailles."
   }
 }

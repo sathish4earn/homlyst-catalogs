@@ -1,5 +1,5 @@
 {
-  "version": 58,
+  "version": 59,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Cari",
@@ -2312,6 +2312,7 @@
     "cf_send": "Hantar",
     "cf_delete": "Padam",
     "cf_close": "Tutup",
-    "cf_button": "Bulatan Keluarga"
+    "cf_button": "Bulatan Keluarga",
+    "cf_coming_soon": "Akan datang: bawa keluarga rakan dan saudara-mara ke dalam Bulatan Keluarga anda. Berbual bersama, kongsi berita dan rancang pertemuan."
   }
 }
