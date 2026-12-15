@@ -1,5 +1,5 @@
 {
-  "version": 60,
+  "version": 61,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "搜索",
@@ -2314,6 +2314,13 @@
     "cf_close": "关闭",
     "cf_button": "家庭圈",
     "cf_coming_soon": "即将推出：把朋友和亲戚的家庭带进你的家庭圈。一起聊天、分享近况、约定聚会。",
-    "fs_cheer_cd": "点个赞表示感谢"
+    "fs_cheer_cd": "点个赞表示感谢",
+    "home_tab_my_home": "我的家",
+    "myhome_prev": "上一页",
+    "myhome_next": "下一页",
+    "myhome_open": "打开%1$s",
+    "myhome_premium_body": "HomLyst 高级版功能。看看它能为你的家庭做什么。",
+    "myhome_premium_action": "查看高级版",
+    "myhome_premium_badge": "高级版"
   }
 }

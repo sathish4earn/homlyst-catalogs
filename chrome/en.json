@@ -1,5 +1,5 @@
 {
-  "version": 61,
+  "version": 62,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Search",
@@ -2314,6 +2314,13 @@
     "cf_close": "Close",
     "cf_button": "Family Circle",
     "cf_coming_soon": "Coming soon: bring the families of your friends and relatives into your Family Circle. Talk together, share news and plan get-togethers.",
-    "fs_cheer_cd": "Say thanks with a thumbs up"
+    "fs_cheer_cd": "Say thanks with a thumbs up",
+    "home_tab_my_home": "My Home",
+    "myhome_prev": "Previous",
+    "myhome_next": "Next",
+    "myhome_open": "Open %1$s",
+    "myhome_premium_body": "Part of HomLyst Premium. See what it does for your family.",
+    "myhome_premium_action": "See Premium",
+    "myhome_premium_badge": "Premium"
   }
 }

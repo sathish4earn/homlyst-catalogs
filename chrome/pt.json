@@ -1,5 +1,5 @@
 {
-  "version": 60,
+  "version": 61,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Buscar",
@@ -2314,6 +2314,13 @@
     "cf_close": "Fechar",
     "cf_button": "Círculo da Família",
     "cf_coming_soon": "Em breve: traga as famílias de amigos e parentes para o seu Círculo da Família. Conversem juntos, partilhem novidades e combinem encontros.",
-    "fs_cheer_cd": "Agradeça com um polegar para cima"
+    "fs_cheer_cd": "Agradeça com um polegar para cima",
+    "home_tab_my_home": "Minha casa",
+    "myhome_prev": "Anterior",
+    "myhome_next": "Próximo",
+    "myhome_open": "Abrir %1$s",
+    "myhome_premium_body": "Parte do HomLyst Premium. Veja o que ele faz pela sua família.",
+    "myhome_premium_action": "Ver Premium",
+    "myhome_premium_badge": "Premium"
   }
 }

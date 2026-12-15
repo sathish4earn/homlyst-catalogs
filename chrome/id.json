@@ -1,5 +1,5 @@
 {
-  "version": 60,
+  "version": 61,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Cari",
@@ -2314,6 +2314,13 @@
     "cf_close": "Tutup",
     "cf_button": "Lingkaran Keluarga",
     "cf_coming_soon": "Segera hadir: ajak keluarga teman dan kerabat ke Lingkaran Keluarga Anda. Mengobrol bersama, berbagi kabar, dan rencanakan pertemuan.",
-    "fs_cheer_cd": "Ucapkan terima kasih dengan jempol"
+    "fs_cheer_cd": "Ucapkan terima kasih dengan jempol",
+    "home_tab_my_home": "Rumahku",
+    "myhome_prev": "Sebelumnya",
+    "myhome_next": "Berikutnya",
+    "myhome_open": "Buka %1$s",
+    "myhome_premium_body": "Bagian dari HomLyst Premium. Lihat manfaatnya untuk keluarga Anda.",
+    "myhome_premium_action": "Lihat Premium",
+    "myhome_premium_badge": "Premium"
   }
 }

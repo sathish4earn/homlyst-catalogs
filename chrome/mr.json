@@ -1,5 +1,5 @@
 {
-  "version": 62,
+  "version": 63,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "शोधा",
@@ -2314,6 +2314,13 @@
     "cf_close": "बंद करा",
     "cf_button": "फॅमिली सर्कल",
     "cf_coming_soon": "लवकरच येत आहे: मित्र आणि नातेवाईकांच्या कुटुंबांना तुमच्या फॅमिली सर्कलमध्ये आणा. एकत्र बोला, बातम्या शेअर करा आणि भेटीगाठी ठरवा.",
-    "fs_cheer_cd": "थम्स अप देऊन धन्यवाद म्हणा"
+    "fs_cheer_cd": "थम्स अप देऊन धन्यवाद म्हणा",
+    "home_tab_my_home": "माझे घर",
+    "myhome_prev": "मागील",
+    "myhome_next": "पुढील",
+    "myhome_open": "%1$s उघडा",
+    "myhome_premium_body": "HomLyst प्रीमियमचा भाग. हे तुमच्या कुटुंबासाठी काय करते ते पहा.",
+    "myhome_premium_action": "प्रीमियम पहा",
+    "myhome_premium_badge": "प्रीमियम"
   }
 }
