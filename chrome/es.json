@@ -1,5 +1,5 @@
 {
-  "version": 59,
+  "version": 60,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Buscar",
@@ -2313,6 +2313,7 @@
     "cf_delete": "Eliminar",
     "cf_close": "Cerrar",
     "cf_button": "Círculo Familiar",
-    "cf_coming_soon": "Próximamente: trae a las familias de tus amigos y parientes a tu Círculo Familiar. Hablen juntos, compartan noticias y planeen reuniones."
+    "cf_coming_soon": "Próximamente: trae a las familias de tus amigos y parientes a tu Círculo Familiar. Hablen juntos, compartan noticias y planeen reuniones.",
+    "fs_cheer_cd": "Da las gracias con un pulgar arriba"
   }
 }
