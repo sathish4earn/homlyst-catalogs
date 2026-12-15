@@ -1,5 +1,5 @@
 {
-  "version": 59,
+  "version": 60,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "搜索",
@@ -2313,6 +2313,7 @@
     "cf_delete": "删除",
     "cf_close": "关闭",
     "cf_button": "家庭圈",
-    "cf_coming_soon": "即将推出：把朋友和亲戚的家庭带进你的家庭圈。一起聊天、分享近况、约定聚会。"
+    "cf_coming_soon": "即将推出：把朋友和亲戚的家庭带进你的家庭圈。一起聊天、分享近况、约定聚会。",
+    "fs_cheer_cd": "点个赞表示感谢"
   }
 }

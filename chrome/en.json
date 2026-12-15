@@ -1,5 +1,5 @@
 {
-  "version": 60,
+  "version": 61,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Search",
@@ -2313,6 +2313,7 @@
     "cf_delete": "Delete",
     "cf_close": "Close",
     "cf_button": "Family Circle",
-    "cf_coming_soon": "Coming soon: bring the families of your friends and relatives into your Family Circle. Talk together, share news and plan get-togethers."
+    "cf_coming_soon": "Coming soon: bring the families of your friends and relatives into your Family Circle. Talk together, share news and plan get-togethers.",
+    "fs_cheer_cd": "Say thanks with a thumbs up"
   }
 }
