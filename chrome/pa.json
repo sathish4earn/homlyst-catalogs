@@ -1,5 +1,5 @@
 {
-  "version": 60,
+  "version": 61,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ਖੋਜੋ",
@@ -2314,6 +2314,13 @@
     "cf_close": "ਬੰਦ ਕਰੋ",
     "cf_button": "ਪਰਿਵਾਰਕ ਸਰਕਲ",
     "cf_coming_soon": "ਜਲਦੀ ਆ ਰਿਹਾ ਹੈ: ਦੋਸਤਾਂ ਅਤੇ ਰਿਸ਼ਤੇਦਾਰਾਂ ਦੇ ਪਰਿਵਾਰਾਂ ਨੂੰ ਆਪਣੇ ਪਰਿਵਾਰਕ ਸਰਕਲ ਵਿੱਚ ਲਿਆਓ। ਇਕੱਠੇ ਗੱਲ ਕਰੋ, ਖ਼ਬਰਾਂ ਸਾਂਝੀਆਂ ਕਰੋ ਅਤੇ ਮਿਲਣ ਦੀ ਯੋਜਨਾ ਬਣਾਓ।",
-    "fs_cheer_cd": "ਥੰਬਸ ਅੱਪ ਨਾਲ ਧੰਨਵਾਦ ਕਹੋ"
+    "fs_cheer_cd": "ਥੰਬਸ ਅੱਪ ਨਾਲ ਧੰਨਵਾਦ ਕਹੋ",
+    "home_tab_my_home": "ਮੇਰਾ ਘਰ",
+    "myhome_prev": "ਪਿਛਲਾ",
+    "myhome_next": "ਅਗਲਾ",
+    "myhome_open": "%1$s ਖੋਲ੍ਹੋ",
+    "myhome_premium_body": "HomLyst ਪ੍ਰੀਮੀਅਮ ਦਾ ਹਿੱਸਾ। ਦੇਖੋ ਇਹ ਤੁਹਾਡੇ ਪਰਿਵਾਰ ਲਈ ਕੀ ਕਰਦਾ ਹੈ।",
+    "myhome_premium_action": "ਪ੍ਰੀਮੀਅਮ ਦੇਖੋ",
+    "myhome_premium_badge": "ਪ੍ਰੀਮੀਅਮ"
   }
 }
