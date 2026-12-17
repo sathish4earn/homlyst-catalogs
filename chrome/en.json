@@ -1,5 +1,5 @@
 {
-  "version": 63,
+  "version": 64,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Search",
@@ -2338,6 +2338,9 @@
     "today_less": "Show less",
     "update_failed_title": "The update didn't finish",
     "update_failed_body": "You can finish it in Google Play. Your lists are safe.",
-    "update_open_play": "Open Google Play"
+    "update_open_play": "Open Google Play",
+    "family_switch_choose": "Choose family",
+    "family_switch_adding_to": "Adding to",
+    "shopping_call_ask_families": "Ask"
   }
 }

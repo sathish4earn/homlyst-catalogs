@@ -1,5 +1,5 @@
 {
-  "version": 62,
+  "version": 63,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "搜索",
@@ -2338,6 +2338,9 @@
     "today_less": "收起",
     "update_failed_title": "更新未完成",
     "update_failed_body": "你可以在 Google Play 中完成更新。你的清单很安全。",
-    "update_open_play": "打开 Google Play"
+    "update_open_play": "打开 Google Play",
+    "family_switch_choose": "选择家庭",
+    "family_switch_adding_to": "添加到",
+    "shopping_call_ask_families": "询问"
   }
 }

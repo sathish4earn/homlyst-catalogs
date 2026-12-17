@@ -1,5 +1,5 @@
 {
-  "version": 62,
+  "version": 63,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "തിരയുക",
@@ -2338,6 +2338,9 @@
     "today_less": "കുറച്ച് കാണിക്കുക",
     "update_failed_title": "അപ്‌ഡേറ്റ് പൂർത്തിയായില്ല",
     "update_failed_body": "Google Play-യിൽ ഇത് പൂർത്തിയാക്കാം. നിങ്ങളുടെ ലിസ്റ്റുകൾ സുരക്ഷിതമാണ്.",
-    "update_open_play": "Google Play തുറക്കുക"
+    "update_open_play": "Google Play തുറക്കുക",
+    "family_switch_choose": "കുടുംബം തിരഞ്ഞെടുക്കുക",
+    "family_switch_adding_to": "ഇതിലേക്ക് ചേർക്കുന്നു",
+    "shopping_call_ask_families": "ആരോട് ചോദിക്കണം"
   }
 }
