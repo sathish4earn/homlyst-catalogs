@@ -1,5 +1,5 @@
 {
-  "version": 65,
+  "version": 66,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "शोधा",
@@ -2341,6 +2341,7 @@
     "update_open_play": "Google Play उघडा",
     "family_switch_choose": "कुटुंब निवडा",
     "family_switch_adding_to": "यात जोडत आहे",
-    "shopping_call_ask_families": "कोणाला विचारायचे"
+    "shopping_call_ask_families": "कोणाला विचारायचे",
+    "family_switch_default": "डिफॉल्ट"
   }
 }

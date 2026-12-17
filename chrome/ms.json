@@ -1,5 +1,5 @@
 {
-  "version": 63,
+  "version": 64,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Cari",
@@ -2341,6 +2341,7 @@
     "update_open_play": "Buka Google Play",
     "family_switch_choose": "Pilih keluarga",
     "family_switch_adding_to": "Menambah ke",
-    "shopping_call_ask_families": "Tanya kepada"
+    "shopping_call_ask_families": "Tanya kepada",
+    "family_switch_default": "Utama"
   }
 }

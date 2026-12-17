@@ -1,5 +1,5 @@
 {
-  "version": 63,
+  "version": 64,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ਖੋਜੋ",
@@ -2341,6 +2341,7 @@
     "update_open_play": "Google Play ਖੋਲ੍ਹੋ",
     "family_switch_choose": "ਪਰਿਵਾਰ ਚੁਣੋ",
     "family_switch_adding_to": "ਇਸ ਵਿੱਚ ਜੋੜ ਰਹੇ ਹਾਂ",
-    "shopping_call_ask_families": "ਕਿਸ ਨੂੰ ਪੁੱਛਣਾ ਹੈ"
+    "shopping_call_ask_families": "ਕਿਸ ਨੂੰ ਪੁੱਛਣਾ ਹੈ",
+    "family_switch_default": "ਡਿਫ਼ਾਲਟ"
   }
 }

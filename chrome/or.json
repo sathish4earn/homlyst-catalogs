@@ -1,5 +1,5 @@
 {
-  "version": 63,
+  "version": 64,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ଖୋଜନ୍ତୁ",
@@ -2341,6 +2341,7 @@
     "update_open_play": "Google Play ଖୋଲନ୍ତୁ",
     "family_switch_choose": "ପରିବାର ବାଛନ୍ତୁ",
     "family_switch_adding_to": "ଏଥିରେ ଯୋଡ଼ୁଛି",
-    "shopping_call_ask_families": "କାହାକୁ ପଚାରିବେ"
+    "shopping_call_ask_families": "କାହାକୁ ପଚାରିବେ",
+    "family_switch_default": "ଡିଫଲ୍ଟ"
   }
 }

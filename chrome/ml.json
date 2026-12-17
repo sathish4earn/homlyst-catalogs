@@ -1,5 +1,5 @@
 {
-  "version": 63,
+  "version": 64,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "തിരയുക",
@@ -2341,6 +2341,7 @@
     "update_open_play": "Google Play തുറക്കുക",
     "family_switch_choose": "കുടുംബം തിരഞ്ഞെടുക്കുക",
     "family_switch_adding_to": "ഇതിലേക്ക് ചേർക്കുന്നു",
-    "shopping_call_ask_families": "ആരോട് ചോദിക്കണം"
+    "shopping_call_ask_families": "ആരോട് ചോദിക്കണം",
+    "family_switch_default": "ഡിഫോൾട്ട്"
   }
 }
