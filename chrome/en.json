@@ -1,5 +1,5 @@
 {
-  "version": 64,
+  "version": 65,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Search",
@@ -2341,6 +2341,7 @@
     "update_open_play": "Open Google Play",
     "family_switch_choose": "Choose family",
     "family_switch_adding_to": "Adding to",
-    "shopping_call_ask_families": "Ask"
+    "shopping_call_ask_families": "Ask",
+    "family_switch_default": "Default"
   }
 }

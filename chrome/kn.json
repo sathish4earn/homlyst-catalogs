@@ -1,5 +1,5 @@
 {
-  "version": 65,
+  "version": 66,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ಹುಡುಕಿ",
@@ -2341,6 +2341,7 @@
     "update_open_play": "Google Play ತೆರೆಯಿರಿ",
     "family_switch_choose": "ಕುಟುಂಬ ಆಯ್ಕೆಮಾಡಿ",
     "family_switch_adding_to": "ಇದಕ್ಕೆ ಸೇರಿಸಲಾಗುತ್ತಿದೆ",
-    "shopping_call_ask_families": "ಯಾರನ್ನು ಕೇಳಬೇಕು"
+    "shopping_call_ask_families": "ಯಾರನ್ನು ಕೇಳಬೇಕು",
+    "family_switch_default": "ಡೀಫಾಲ್ಟ್"
   }
 }

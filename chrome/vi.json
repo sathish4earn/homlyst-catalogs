@@ -1,5 +1,5 @@
 {
-  "version": 63,
+  "version": 64,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Tìm kiếm",
@@ -2341,6 +2341,7 @@
     "update_open_play": "Mở Google Play",
     "family_switch_choose": "Chọn gia đình",
     "family_switch_adding_to": "Đang thêm vào",
-    "shopping_call_ask_families": "Hỏi"
+    "shopping_call_ask_families": "Hỏi",
+    "family_switch_default": "Mặc định"
   }
 }
