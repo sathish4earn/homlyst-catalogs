@@ -1,5 +1,5 @@
 {
-  "version": 61,
+  "version": 62,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ค้นหา",
@@ -2321,6 +2321,23 @@
     "myhome_open": "เปิด%1$s",
     "myhome_premium_body": "เป็นส่วนหนึ่งของ HomLyst พรีเมียม ดูว่าช่วยครอบครัวของคุณได้อย่างไร",
     "myhome_premium_action": "ดูพรีเมียม",
-    "myhome_premium_badge": "พรีเมียม"
+    "myhome_premium_badge": "พรีเมียม",
+    "fs_full_view": "เต็มจอ",
+    "fs_exit_full_view": "ออกจากโหมดเต็มจอ",
+    "backup_rejoin_title": "ไม่สามารถเชื่อมต่อคุณกลับเข้าครอบครัวได้",
+    "backup_rejoin_body": "ข้อมูลของคุณกลับมาแล้ว แต่ยังเชื่อมโทรศัพท์เครื่องนี้กับพื้นที่ครอบครัวของคุณไม่ได้ (มักเกิดจากสัญญาณอ่อน) ครอบครัวจะยังมองไม่เห็นคุณในนั้นจนกว่าจะเสร็จ",
+    "backup_rejoin_retry": "ลองอีกครั้ง",
+    "backup_rejoin_later": "ภายหลัง",
+    "backup_rejoin_trying": "กำลังเชื่อมต่อใหม่…",
+    "backup_rejoin_done_title": "คุณกลับมาอยู่กับครอบครัวแล้ว",
+    "backup_rejoin_done_body": "พื้นที่ครอบครัว ทริป และช่วงเวลาของคุณเชื่อมต่อกับโทรศัพท์เครื่องนี้อีกครั้งแล้ว",
+    "today_quiet_title": "ที่บ้านเรียบร้อยดี",
+    "today_quiet_body": "ตอนนี้ไม่มีอะไรต้องให้คุณจัดการ",
+    "today_photo": "ส่งรูปภาพ",
+    "today_reply": "ตอบกลับ",
+    "today_less": "แสดงน้อยลง",
+    "update_failed_title": "การอัปเดตไม่เสร็จสมบูรณ์",
+    "update_failed_body": "คุณทำให้เสร็จได้ใน Google Play รายการของคุณปลอดภัย",
+    "update_open_play": "เปิด Google Play"
   }
 }

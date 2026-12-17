@@ -1,5 +1,5 @@
 {
-  "version": 63,
+  "version": 64,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "शोधा",
@@ -2321,6 +2321,23 @@
     "myhome_open": "%1$s उघडा",
     "myhome_premium_body": "HomLyst प्रीमियमचा भाग. हे तुमच्या कुटुंबासाठी काय करते ते पहा.",
     "myhome_premium_action": "प्रीमियम पहा",
-    "myhome_premium_badge": "प्रीमियम"
+    "myhome_premium_badge": "प्रीमियम",
+    "fs_full_view": "पूर्ण स्क्रीन",
+    "fs_exit_full_view": "पूर्ण स्क्रीनमधून बाहेर पडा",
+    "backup_rejoin_title": "तुम्हाला तुमच्या कुटुंबाशी पुन्हा जोडता आले नाही",
+    "backup_rejoin_body": "तुमचा डेटा परत आला आहे, पण हा फोन अजून तुमच्या फॅमिली स्पेसशी जोडता आला नाही (बहुतेक कमकुवत कनेक्शनमुळे). हे होईपर्यंत तुमचे कुटुंब तुम्हाला तिथे पाहू शकत नाही.",
+    "backup_rejoin_retry": "पुन्हा प्रयत्न करा",
+    "backup_rejoin_later": "नंतर",
+    "backup_rejoin_trying": "पुन्हा जोडत आहे…",
+    "backup_rejoin_done_title": "तुम्ही पुन्हा तुमच्या कुटुंबात आलात",
+    "backup_rejoin_done_body": "तुमच्या फॅमिली स्पेस, ट्रिप आणि क्षण पुन्हा या फोनशी जोडले गेले आहेत.",
+    "today_quiet_title": "घरी सर्व ठीक आहे",
+    "today_quiet_body": "सध्या तुमची गरज असलेले काहीही नाही",
+    "today_photo": "एक फोटो पाठवला",
+    "today_reply": "उत्तर द्या",
+    "today_less": "कमी दाखवा",
+    "update_failed_title": "अपडेट पूर्ण झाले नाही",
+    "update_failed_body": "तुम्ही ते Google Play मध्ये पूर्ण करू शकता. तुमच्या याद्या सुरक्षित आहेत.",
+    "update_open_play": "Google Play उघडा"
   }
 }

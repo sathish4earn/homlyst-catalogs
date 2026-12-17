@@ -1,5 +1,5 @@
 {
-  "version": 61,
+  "version": 62,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ଖୋଜନ୍ତୁ",
@@ -2321,6 +2321,23 @@
     "myhome_open": "%1$s ଖୋଲନ୍ତୁ",
     "myhome_premium_body": "HomLyst ପ୍ରିମିୟମର ଅଂଶ। ଏହା ଆପଣଙ୍କ ପରିବାର ପାଇଁ କ'ଣ କରେ ଦେଖନ୍ତୁ।",
     "myhome_premium_action": "ପ୍ରିମିୟମ ଦେଖନ୍ତୁ",
-    "myhome_premium_badge": "ପ୍ରିମିୟମ"
+    "myhome_premium_badge": "ପ୍ରିମିୟମ",
+    "fs_full_view": "ପୂର୍ଣ୍ଣ ସ୍କ୍ରିନ୍",
+    "fs_exit_full_view": "ପୂର୍ଣ୍ଣ ସ୍କ୍ରିନ୍‌ରୁ ବାହାରନ୍ତୁ",
+    "backup_rejoin_title": "ଆପଣଙ୍କୁ ଆପଣଙ୍କ ପରିବାର ସହ ପୁଣି ଯୋଡ଼ି ପାରିଲୁ ନାହିଁ",
+    "backup_rejoin_body": "ଆପଣଙ୍କ ଡାଟା ଫେରି ଆସିଛି, କିନ୍ତୁ ଏହି ଫୋନକୁ ଏପର୍ଯ୍ୟନ୍ତ ଆପଣଙ୍କ ଫ୍ୟାମିଲି ସ୍ପେସ୍‌ ସହ ଯୋଡ଼ି ପାରିଲୁ ନାହିଁ (ସାଧାରଣତଃ ଦୁର୍ବଳ ସଂଯୋଗ ଯୋଗୁଁ)। ଏହା ନହେବା ପର୍ଯ୍ୟନ୍ତ ଆପଣଙ୍କ ପରିବାର ଆପଣଙ୍କୁ ସେଠାରେ ଦେଖିପାରିବେ ନାହିଁ।",
+    "backup_rejoin_retry": "ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ",
+    "backup_rejoin_later": "ପରେ",
+    "backup_rejoin_trying": "ପୁଣି ଯୋଡ଼ୁଛି…",
+    "backup_rejoin_done_title": "ଆପଣ ପୁଣି ଆପଣଙ୍କ ପରିବାରରେ ଅଛନ୍ତି",
+    "backup_rejoin_done_body": "ଆପଣଙ୍କ ଫ୍ୟାମିଲି ସ୍ପେସ୍‌, ଟ୍ରିପ୍ ଓ ମୁହୂର୍ତ୍ତ ପୁଣି ଏହି ଫୋନ ସହ ଯୋଡ଼ି ହୋଇଗଲା।",
+    "today_quiet_title": "ଘରେ ସବୁ ଠିକ୍ ଅଛି",
+    "today_quiet_body": "ବର୍ତ୍ତମାନ ଆପଣଙ୍କ ଦରକାର ପଡ଼ୁଥିବା କିଛି ନାହିଁ",
+    "today_photo": "ଏକ ଫଟୋ ପଠାଇଲେ",
+    "today_reply": "ଉତ୍ତର ଦିଅନ୍ତୁ",
+    "today_less": "କମ୍ ଦେଖାନ୍ତୁ",
+    "update_failed_title": "ଅପଡେଟ୍ ସମ୍ପୂର୍ଣ୍ଣ ହେଲା ନାହିଁ",
+    "update_failed_body": "ଆପଣ ଏହାକୁ Google Play ରେ ସମ୍ପୂର୍ଣ୍ଣ କରିପାରିବେ। ଆପଣଙ୍କ ତାଲିକା ସୁରକ୍ଷିତ ଅଛି।",
+    "update_open_play": "Google Play ଖୋଲନ୍ତୁ"
   }
 }

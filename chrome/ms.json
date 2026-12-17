@@ -1,5 +1,5 @@
 {
-  "version": 61,
+  "version": 62,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Cari",
@@ -2321,6 +2321,23 @@
     "myhome_open": "Buka %1$s",
     "myhome_premium_body": "Sebahagian daripada HomLyst Premium. Lihat manfaatnya untuk keluarga anda.",
     "myhome_premium_action": "Lihat Premium",
-    "myhome_premium_badge": "Premium"
+    "myhome_premium_badge": "Premium",
+    "fs_full_view": "Skrin penuh",
+    "fs_exit_full_view": "Keluar dari skrin penuh",
+    "backup_rejoin_title": "Tidak dapat menyambungkan anda semula kepada keluarga",
+    "backup_rejoin_body": "Data anda sudah kembali, tetapi telefon ini belum dapat dipautkan ke Ruang Keluarga anda (biasanya kerana sambungan lemah). Keluarga anda tidak dapat melihat anda di sana sehingga ia selesai.",
+    "backup_rejoin_retry": "Cuba lagi",
+    "backup_rejoin_later": "Nanti",
+    "backup_rejoin_trying": "Menyambung semula…",
+    "backup_rejoin_done_title": "Anda kembali bersama keluarga",
+    "backup_rejoin_done_body": "Ruang Keluarga, percutian dan detik anda disambungkan semula ke telefon ini.",
+    "today_quiet_title": "Semua baik di rumah",
+    "today_quiet_body": "Tiada apa yang memerlukan anda sekarang",
+    "today_photo": "Menghantar foto",
+    "today_reply": "Balas",
+    "today_less": "Tunjuk kurang",
+    "update_failed_title": "Kemas kini tidak selesai",
+    "update_failed_body": "Anda boleh menyelesaikannya di Google Play. Senarai anda selamat.",
+    "update_open_play": "Buka Google Play"
   }
 }
