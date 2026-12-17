@@ -1,5 +1,5 @@
 {
-  "version": 63,
+  "version": 64,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "खोजें",
@@ -2321,6 +2321,23 @@
     "myhome_open": "%1$s खोलें",
     "myhome_premium_body": "HomLyst प्रीमियम का हिस्सा। देखें यह आपके परिवार के लिए क्या करता है।",
     "myhome_premium_action": "प्रीमियम देखें",
-    "myhome_premium_badge": "प्रीमियम"
+    "myhome_premium_badge": "प्रीमियम",
+    "fs_full_view": "पूरी स्क्रीन",
+    "fs_exit_full_view": "पूरी स्क्रीन से बाहर निकलें",
+    "backup_rejoin_title": "आपको आपके परिवार से दोबारा नहीं जोड़ पाए",
+    "backup_rejoin_body": "आपका डेटा वापस आ गया है, लेकिन हम इस फ़ोन को अभी आपके फैमिली स्पेस से नहीं जोड़ पाए (आमतौर पर कमज़ोर कनेक्शन की वजह से)। जब तक यह नहीं होता, आपका परिवार आपको वहाँ नहीं देख सकता।",
+    "backup_rejoin_retry": "फिर कोशिश करें",
+    "backup_rejoin_later": "बाद में",
+    "backup_rejoin_trying": "दोबारा जोड़ रहे हैं…",
+    "backup_rejoin_done_title": "आप अपने परिवार में वापस आ गए हैं",
+    "backup_rejoin_done_body": "आपके फैमिली स्पेस, ट्रिप और पल फिर से इस फ़ोन से जुड़ गए हैं।",
+    "today_quiet_title": "घर पर सब ठीक है",
+    "today_quiet_body": "अभी आपकी ज़रूरत किसी चीज़ को नहीं है",
+    "today_photo": "एक फ़ोटो भेजी",
+    "today_reply": "जवाब दें",
+    "today_less": "कम दिखाएँ",
+    "update_failed_title": "अपडेट पूरा नहीं हुआ",
+    "update_failed_body": "आप इसे Google Play में पूरा कर सकते हैं। आपकी सूचियाँ सुरक्षित हैं।",
+    "update_open_play": "Google Play खोलें"
   }
 }

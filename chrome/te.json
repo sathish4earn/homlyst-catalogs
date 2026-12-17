@@ -1,5 +1,5 @@
 {
-  "version": 63,
+  "version": 64,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "వెతకు",
@@ -2321,6 +2321,23 @@
     "myhome_open": "%1$s తెరువు",
     "myhome_premium_body": "HomLyst ప్రీమియంలో భాగం. ఇది మీ కుటుంబానికి ఏం చేస్తుందో చూడండి.",
     "myhome_premium_action": "ప్రీమియం చూడండి",
-    "myhome_premium_badge": "ప్రీమియం"
+    "myhome_premium_badge": "ప్రీమియం",
+    "fs_full_view": "పూర్తి స్క్రీన్",
+    "fs_exit_full_view": "పూర్తి స్క్రీన్ నుండి బయటకు",
+    "backup_rejoin_title": "మిమ్మల్ని మీ కుటుంబంతో మళ్లీ కలపలేకపోయాం",
+    "backup_rejoin_body": "మీ డేటా తిరిగి వచ్చింది, కానీ ఈ ఫోన్‌ను ఇంకా మీ ఫ్యామిలీ స్పేస్‌కు కలపలేకపోయాం (సాధారణంగా బలహీనమైన కనెక్షన్ వల్ల). ఇది పూర్తయ్యే వరకు మీ కుటుంబం మిమ్మల్ని అక్కడ చూడలేదు.",
+    "backup_rejoin_retry": "మళ్లీ ప్రయత్నించండి",
+    "backup_rejoin_later": "తర్వాత",
+    "backup_rejoin_trying": "మళ్లీ కలుపుతోంది…",
+    "backup_rejoin_done_title": "మీరు మళ్లీ మీ కుటుంబంలో చేరారు",
+    "backup_rejoin_done_body": "మీ ఫ్యామిలీ స్పేస్‌లు, ట్రిప్‌లు మరియు క్షణాలు మళ్లీ ఈ ఫోన్‌కు కనెక్ట్ అయ్యాయి.",
+    "today_quiet_title": "ఇంట్లో అంతా బాగుంది",
+    "today_quiet_body": "ప్రస్తుతం మీ అవసరం ఏదీ లేదు",
+    "today_photo": "ఒక ఫోటో పంపారు",
+    "today_reply": "జవాబు",
+    "today_less": "తక్కువ చూపించు",
+    "update_failed_title": "అప్‌డేట్ పూర్తి కాలేదు",
+    "update_failed_body": "మీరు దీన్ని Google Play‌లో పూర్తి చేయవచ్చు. మీ జాబితాలు సురక్షితంగా ఉన్నాయి.",
+    "update_open_play": "Google Play తెరవండి"
   }
 }

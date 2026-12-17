@@ -1,5 +1,5 @@
 {
-  "version": 63,
+  "version": 64,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "খুঁজুন",
@@ -2321,6 +2321,23 @@
     "myhome_open": "%1$s খুলুন",
     "myhome_premium_body": "HomLyst প্রিমিয়ামের অংশ। এটি আপনার পরিবারের জন্য কী করে দেখুন।",
     "myhome_premium_action": "প্রিমিয়াম দেখুন",
-    "myhome_premium_badge": "প্রিমিয়াম"
+    "myhome_premium_badge": "প্রিমিয়াম",
+    "fs_full_view": "পূর্ণ স্ক্রিন",
+    "fs_exit_full_view": "পূর্ণ স্ক্রিন থেকে বের হন",
+    "backup_rejoin_title": "আপনাকে আপনার পরিবারের সাথে আবার যুক্ত করা যায়নি",
+    "backup_rejoin_body": "আপনার ডেটা ফিরে এসেছে, কিন্তু এই ফোনটি এখনও আপনার পরিবার স্পেসের সাথে যুক্ত করা যায়নি (সাধারণত দুর্বল সংযোগের কারণে)। এটি না হওয়া পর্যন্ত আপনার পরিবার আপনাকে সেখানে দেখতে পাবে না।",
+    "backup_rejoin_retry": "আবার চেষ্টা করুন",
+    "backup_rejoin_later": "পরে",
+    "backup_rejoin_trying": "আবার যুক্ত করা হচ্ছে…",
+    "backup_rejoin_done_title": "আপনি আবার আপনার পরিবারে ফিরে এসেছেন",
+    "backup_rejoin_done_body": "আপনার পরিবার স্পেস, ট্রিপ আর মুহূর্ত আবার এই ফোনের সাথে যুক্ত হয়েছে।",
+    "today_quiet_title": "বাড়িতে সব ঠিক আছে",
+    "today_quiet_body": "এখন আপনার মনোযোগ দরকার এমন কিছু নেই",
+    "today_photo": "একটি ছবি পাঠিয়েছেন",
+    "today_reply": "উত্তর দিন",
+    "today_less": "কম দেখান",
+    "update_failed_title": "আপডেট শেষ হয়নি",
+    "update_failed_body": "আপনি Google Play-তে এটি শেষ করতে পারেন। আপনার তালিকাগুলি নিরাপদ আছে।",
+    "update_open_play": "Google Play খুলুন"
   }
 }

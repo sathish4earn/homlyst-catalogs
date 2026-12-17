@@ -1,5 +1,5 @@
 {
-  "version": 61,
+  "version": 62,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Rechercher",
@@ -2321,6 +2321,23 @@
     "myhome_open": "Ouvrir %1$s",
     "myhome_premium_body": "Inclus dans HomLyst Premium. Découvrez ce qu'il apporte à votre famille.",
     "myhome_premium_action": "Voir Premium",
-    "myhome_premium_badge": "Premium"
+    "myhome_premium_badge": "Premium",
+    "fs_full_view": "Plein écran",
+    "fs_exit_full_view": "Quitter le plein écran",
+    "backup_rejoin_title": "Impossible de vous reconnecter à votre famille",
+    "backup_rejoin_body": "Vos données sont de retour, mais nous n'avons pas encore pu relier ce téléphone à votre Espace Famille (souvent à cause d'une connexion faible). Votre famille ne peut pas vous y voir tant que ce n'est pas fait.",
+    "backup_rejoin_retry": "Réessayer",
+    "backup_rejoin_later": "Plus tard",
+    "backup_rejoin_trying": "Reconnexion…",
+    "backup_rejoin_done_title": "Vous avez retrouvé votre famille",
+    "backup_rejoin_done_body": "Vos Espaces Famille, voyages et moments sont de nouveau reliés à ce téléphone.",
+    "today_quiet_title": "Tout va bien à la maison",
+    "today_quiet_body": "Rien ne requiert votre attention pour l'instant",
+    "today_photo": "A envoyé une photo",
+    "today_reply": "Répondre",
+    "today_less": "Afficher moins",
+    "update_failed_title": "La mise à jour n'a pas abouti",
+    "update_failed_body": "Vous pouvez la terminer sur Google Play. Vos listes sont en sécurité.",
+    "update_open_play": "Ouvrir Google Play"
   }
 }

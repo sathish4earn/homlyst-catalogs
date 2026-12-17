@@ -1,5 +1,5 @@
 {
-  "version": 61,
+  "version": 62,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Tìm kiếm",
@@ -2321,6 +2321,23 @@
     "myhome_open": "Mở %1$s",
     "myhome_premium_body": "Thuộc HomLyst Premium. Xem tính năng này giúp gì cho gia đình bạn.",
     "myhome_premium_action": "Xem Premium",
-    "myhome_premium_badge": "Premium"
+    "myhome_premium_badge": "Premium",
+    "fs_full_view": "Toàn màn hình",
+    "fs_exit_full_view": "Thoát toàn màn hình",
+    "backup_rejoin_title": "Không thể kết nối lại bạn với gia đình",
+    "backup_rejoin_body": "Dữ liệu của bạn đã trở lại, nhưng chưa thể liên kết điện thoại này với Không gian gia đình của bạn (thường do kết nối yếu). Gia đình bạn chưa thể thấy bạn ở đó cho đến khi hoàn tất.",
+    "backup_rejoin_retry": "Thử lại",
+    "backup_rejoin_later": "Để sau",
+    "backup_rejoin_trying": "Đang kết nối lại…",
+    "backup_rejoin_done_title": "Bạn đã trở lại với gia đình",
+    "backup_rejoin_done_body": "Không gian gia đình, chuyến đi và khoảnh khắc của bạn đã được kết nối lại với điện thoại này.",
+    "today_quiet_title": "Ở nhà mọi thứ đều ổn",
+    "today_quiet_body": "Hiện không có việc gì cần bạn",
+    "today_photo": "Đã gửi một ảnh",
+    "today_reply": "Trả lời",
+    "today_less": "Thu gọn",
+    "update_failed_title": "Bản cập nhật chưa hoàn tất",
+    "update_failed_body": "Bạn có thể hoàn tất trong Google Play. Danh sách của bạn vẫn an toàn.",
+    "update_open_play": "Mở Google Play"
   }
 }

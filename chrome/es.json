@@ -1,5 +1,5 @@
 {
-  "version": 61,
+  "version": 62,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Buscar",
@@ -2321,6 +2321,23 @@
     "myhome_open": "Abrir %1$s",
     "myhome_premium_body": "Parte de HomLyst Premium. Mira lo que hace por tu familia.",
     "myhome_premium_action": "Ver Premium",
-    "myhome_premium_badge": "Premium"
+    "myhome_premium_badge": "Premium",
+    "fs_full_view": "Pantalla completa",
+    "fs_exit_full_view": "Salir de pantalla completa",
+    "backup_rejoin_title": "No pudimos volver a conectarte con tu familia",
+    "backup_rejoin_body": "Tus datos ya están de vuelta, pero aún no pudimos vincular este teléfono a tu Espacio Familiar (normalmente por una conexión débil). Tu familia no podrá verte allí hasta que se complete.",
+    "backup_rejoin_retry": "Reintentar",
+    "backup_rejoin_later": "Más tarde",
+    "backup_rejoin_trying": "Reconectando…",
+    "backup_rejoin_done_title": "Ya estás de vuelta en tu familia",
+    "backup_rejoin_done_body": "Tus Espacios Familiares, viajes y momentos vuelven a estar conectados a este teléfono.",
+    "today_quiet_title": "Todo bien en casa",
+    "today_quiet_body": "Nada te necesita ahora mismo",
+    "today_photo": "Envió una foto",
+    "today_reply": "Responder",
+    "today_less": "Mostrar menos",
+    "update_failed_title": "La actualización no terminó",
+    "update_failed_body": "Puedes terminarla en Google Play. Tus listas están a salvo.",
+    "update_open_play": "Abrir Google Play"
   }
 }

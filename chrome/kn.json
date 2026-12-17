@@ -1,5 +1,5 @@
 {
-  "version": 63,
+  "version": 64,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ಹುಡುಕಿ",
@@ -2321,6 +2321,23 @@
     "myhome_open": "%1$s ತೆರೆಯಿರಿ",
     "myhome_premium_body": "HomLyst ಪ್ರೀಮಿಯಂನ ಭಾಗ. ಇದು ನಿಮ್ಮ ಕುಟುಂಬಕ್ಕೆ ಏನು ಮಾಡುತ್ತದೆ ಎಂದು ನೋಡಿ.",
     "myhome_premium_action": "ಪ್ರೀಮಿಯಂ ನೋಡಿ",
-    "myhome_premium_badge": "ಪ್ರೀಮಿಯಂ"
+    "myhome_premium_badge": "ಪ್ರೀಮಿಯಂ",
+    "fs_full_view": "ಪೂರ್ಣ ಪರದೆ",
+    "fs_exit_full_view": "ಪೂರ್ಣ ಪರದೆಯಿಂದ ಹೊರಬನ್ನಿ",
+    "backup_rejoin_title": "ನಿಮ್ಮನ್ನು ನಿಮ್ಮ ಕುಟುಂಬಕ್ಕೆ ಮತ್ತೆ ಸಂಪರ್ಕಿಸಲು ಆಗಲಿಲ್ಲ",
+    "backup_rejoin_body": "ನಿಮ್ಮ ಡೇಟಾ ಮರಳಿ ಬಂದಿದೆ, ಆದರೆ ಈ ಫೋನ್ ಅನ್ನು ಇನ್ನೂ ನಿಮ್ಮ ಫ್ಯಾಮಿಲಿ ಸ್ಪೇಸ್‌ಗೆ ಜೋಡಿಸಲು ಆಗಲಿಲ್ಲ (ಸಾಮಾನ್ಯವಾಗಿ ದುರ್ಬಲ ಸಂಪರ್ಕದಿಂದ). ಇದು ಮುಗಿಯುವವರೆಗೆ ನಿಮ್ಮ ಕುಟುಂಬಕ್ಕೆ ನೀವು ಅಲ್ಲಿ ಕಾಣುವುದಿಲ್ಲ.",
+    "backup_rejoin_retry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+    "backup_rejoin_later": "ನಂತರ",
+    "backup_rejoin_trying": "ಮತ್ತೆ ಸಂಪರ್ಕಿಸಲಾಗುತ್ತಿದೆ…",
+    "backup_rejoin_done_title": "ನೀವು ಮತ್ತೆ ನಿಮ್ಮ ಕುಟುಂಬದಲ್ಲಿದ್ದೀರಿ",
+    "backup_rejoin_done_body": "ನಿಮ್ಮ ಫ್ಯಾಮಿಲಿ ಸ್ಪೇಸ್‌ಗಳು, ಟ್ರಿಪ್‌ಗಳು ಮತ್ತು ಕ್ಷಣಗಳು ಮತ್ತೆ ಈ ಫೋನ್‌ಗೆ ಸಂಪರ್ಕಗೊಂಡಿವೆ.",
+    "today_quiet_title": "ಮನೆಯಲ್ಲಿ ಎಲ್ಲವೂ ಚೆನ್ನಾಗಿದೆ",
+    "today_quiet_body": "ಈಗ ನಿಮ್ಮ ಗಮನ ಬೇಕಾದುದು ಏನೂ ಇಲ್ಲ",
+    "today_photo": "ಒಂದು ಫೋಟೋ ಕಳುಹಿಸಿದ್ದಾರೆ",
+    "today_reply": "ಉತ್ತರಿಸಿ",
+    "today_less": "ಕಡಿಮೆ ತೋರಿಸಿ",
+    "update_failed_title": "ಅಪ್‌ಡೇಟ್ ಪೂರ್ಣಗೊಂಡಿಲ್ಲ",
+    "update_failed_body": "ನೀವು ಇದನ್ನು Google Play ನಲ್ಲಿ ಪೂರ್ಣಗೊಳಿಸಬಹುದು. ನಿಮ್ಮ ಪಟ್ಟಿಗಳು ಸುರಕ್ಷಿತವಾಗಿವೆ.",
+    "update_open_play": "Google Play ತೆರೆಯಿರಿ"
   }
 }

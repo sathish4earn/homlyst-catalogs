@@ -1,5 +1,5 @@
 {
-  "version": 61,
+  "version": 62,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "શોધો",
@@ -2321,6 +2321,23 @@
     "myhome_open": "%1$s ખોલો",
     "myhome_premium_body": "HomLyst પ્રીમિયમનો ભાગ. તે તમારા પરિવાર માટે શું કરે છે તે જુઓ.",
     "myhome_premium_action": "પ્રીમિયમ જુઓ",
-    "myhome_premium_badge": "પ્રીમિયમ"
+    "myhome_premium_badge": "પ્રીમિયમ",
+    "fs_full_view": "પૂર્ણ સ્ક્રીન",
+    "fs_exit_full_view": "પૂર્ણ સ્ક્રીનમાંથી બહાર નીકળો",
+    "backup_rejoin_title": "તમને તમારા પરિવાર સાથે ફરી જોડી શક્યા નહીં",
+    "backup_rejoin_body": "તમારો ડેટા પાછો આવી ગયો છે, પણ આ ફોનને હજી તમારી ફેમિલી સ્પેસ સાથે જોડી શક્યા નહીં (સામાન્ય રીતે નબળા કનેક્શનને કારણે). આ પૂરું ન થાય ત્યાં સુધી તમારો પરિવાર તમને ત્યાં જોઈ શકશે નહીં.",
+    "backup_rejoin_retry": "ફરી પ્રયાસ કરો",
+    "backup_rejoin_later": "પછી",
+    "backup_rejoin_trying": "ફરી જોડાઈ રહ્યું છે…",
+    "backup_rejoin_done_title": "તમે ફરી તમારા પરિવારમાં છો",
+    "backup_rejoin_done_body": "તમારી ફેમિલી સ્પેસ, ટ્રિપ અને પળો ફરીથી આ ફોન સાથે જોડાઈ ગયા છે.",
+    "today_quiet_title": "ઘરે બધું બરાબર છે",
+    "today_quiet_body": "અત્યારે તમારી જરૂર હોય એવું કંઈ નથી",
+    "today_photo": "એક ફોટો મોકલ્યો",
+    "today_reply": "જવાબ આપો",
+    "today_less": "ઓછું બતાવો",
+    "update_failed_title": "અપડેટ પૂરું થયું નહીં",
+    "update_failed_body": "તમે તેને Google Play માં પૂરું કરી શકો છો. તમારી યાદીઓ સુરક્ષિત છે.",
+    "update_open_play": "Google Play ખોલો"
   }
 }
