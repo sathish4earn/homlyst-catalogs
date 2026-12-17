@@ -1,5 +1,5 @@
 {
-  "version": 62,
+  "version": 63,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ਖੋਜੋ",
@@ -2338,6 +2338,9 @@
     "today_less": "ਘੱਟ ਦਿਖਾਓ",
     "update_failed_title": "ਅੱਪਡੇਟ ਪੂਰਾ ਨਹੀਂ ਹੋਇਆ",
     "update_failed_body": "ਤੁਸੀਂ ਇਸਨੂੰ Google Play ਵਿੱਚ ਪੂਰਾ ਕਰ ਸਕਦੇ ਹੋ। ਤੁਹਾਡੀਆਂ ਸੂਚੀਆਂ ਸੁਰੱਖਿਅਤ ਹਨ।",
-    "update_open_play": "Google Play ਖੋਲ੍ਹੋ"
+    "update_open_play": "Google Play ਖੋਲ੍ਹੋ",
+    "family_switch_choose": "ਪਰਿਵਾਰ ਚੁਣੋ",
+    "family_switch_adding_to": "ਇਸ ਵਿੱਚ ਜੋੜ ਰਹੇ ਹਾਂ",
+    "shopping_call_ask_families": "ਕਿਸ ਨੂੰ ਪੁੱਛਣਾ ਹੈ"
   }
 }

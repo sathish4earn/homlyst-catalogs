@@ -1,5 +1,5 @@
 {
-  "version": 64,
+  "version": 65,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "వెతకు",
@@ -2338,6 +2338,9 @@
     "today_less": "తక్కువ చూపించు",
     "update_failed_title": "అప్‌డేట్ పూర్తి కాలేదు",
     "update_failed_body": "మీరు దీన్ని Google Play‌లో పూర్తి చేయవచ్చు. మీ జాబితాలు సురక్షితంగా ఉన్నాయి.",
-    "update_open_play": "Google Play తెరవండి"
+    "update_open_play": "Google Play తెరవండి",
+    "family_switch_choose": "కుటుంబాన్ని ఎంచుకోండి",
+    "family_switch_adding_to": "ఇందులో చేరుస్తోంది",
+    "shopping_call_ask_families": "ఎవరిని అడగాలి"
   }
 }

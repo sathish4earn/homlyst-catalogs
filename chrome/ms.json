@@ -1,5 +1,5 @@
 {
-  "version": 62,
+  "version": 63,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Cari",
@@ -2338,6 +2338,9 @@
     "today_less": "Tunjuk kurang",
     "update_failed_title": "Kemas kini tidak selesai",
     "update_failed_body": "Anda boleh menyelesaikannya di Google Play. Senarai anda selamat.",
-    "update_open_play": "Buka Google Play"
+    "update_open_play": "Buka Google Play",
+    "family_switch_choose": "Pilih keluarga",
+    "family_switch_adding_to": "Menambah ke",
+    "shopping_call_ask_families": "Tanya kepada"
   }
 }

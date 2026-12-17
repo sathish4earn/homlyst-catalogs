@@ -1,5 +1,5 @@
 {
-  "version": 64,
+  "version": 65,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "খুঁজুন",
@@ -2338,6 +2338,9 @@
     "today_less": "কম দেখান",
     "update_failed_title": "আপডেট শেষ হয়নি",
     "update_failed_body": "আপনি Google Play-তে এটি শেষ করতে পারেন। আপনার তালিকাগুলি নিরাপদ আছে।",
-    "update_open_play": "Google Play খুলুন"
+    "update_open_play": "Google Play খুলুন",
+    "family_switch_choose": "পরিবার বেছে নিন",
+    "family_switch_adding_to": "এতে যোগ করা হচ্ছে",
+    "shopping_call_ask_families": "কাকে জিজ্ঞেস করবেন"
   }
 }
