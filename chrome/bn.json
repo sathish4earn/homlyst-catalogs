@@ -1,5 +1,5 @@
 {
-  "version": 67,
+  "version": 68,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "খুঁজুন",
@@ -2358,6 +2358,7 @@
     "family_take_not_bought": "কেনা হয়নি",
     "family_take_total": "মোট",
     "family_take_so_far": "এখন পর্যন্ত",
-    "family_take_gone": "এই কেনাকাটা আর পাওয়া যাচ্ছে না।"
+    "family_take_gone": "এই কেনাকাটা আর পাওয়া যাচ্ছে না।",
+    "share_moment_caption": "কিছু লিখুন (ঐচ্ছিক)"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "version": 67,
+  "version": 68,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "వెతకు",
@@ -2358,6 +2358,7 @@
     "family_take_not_bought": "కొనలేదు",
     "family_take_total": "మొత్తం",
     "family_take_so_far": "ఇప్పటివరకు",
-    "family_take_gone": "ఈ షాపింగ్ ఇక అందుబాటులో లేదు."
+    "family_take_gone": "ఈ షాపింగ్ ఇక అందుబాటులో లేదు.",
+    "share_moment_caption": "ఏదైనా చెప్పండి (ఐచ్ఛికం)"
   }
 }
