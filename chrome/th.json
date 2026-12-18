@@ -1,5 +1,5 @@
 {
-  "version": 64,
+  "version": 65,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ค้นหา",
@@ -2342,6 +2342,22 @@
     "family_switch_choose": "เลือกครอบครัว",
     "family_switch_adding_to": "กำลังเพิ่มไปที่",
     "shopping_call_ask_families": "ถามใคร",
-    "family_switch_default": "ค่าเริ่มต้น"
+    "family_switch_default": "ค่าเริ่มต้น",
+    "family_take_shopping": "%1$s กำลังซื้อของ",
+    "family_take_took": "%1$s หยิบไป %2$s รายการ",
+    "family_take_finished": "%1$s ซื้อของเสร็จแล้ว",
+    "family_take_stopped": "%1$s นำของกลับคืน",
+    "family_take_bought": "ซื้อแล้ว %1$s จาก %2$s",
+    "family_take_in_cart": "อยู่ในรถเข็น ยังไม่เริ่มซื้อ",
+    "family_take_you": "คุณ",
+    "family_take_page_title": "ซื้อของของครอบครัว",
+    "family_take_step_started": "%1$s เริ่มซื้อของ",
+    "family_take_step_done": "%1$s ซื้อของเสร็จแล้ว",
+    "family_take_not_yet": "ยังไม่เสร็จ",
+    "family_take_items": "รายการ",
+    "family_take_not_bought": "ไม่ได้ซื้อ",
+    "family_take_total": "รวม",
+    "family_take_so_far": "จนถึงตอนนี้",
+    "family_take_gone": "รายการซื้อของนี้ไม่มีแล้ว"
   }
 }

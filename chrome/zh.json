@@ -1,5 +1,5 @@
 {
-  "version": 64,
+  "version": 65,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "搜索",
@@ -2342,6 +2342,22 @@
     "family_switch_choose": "选择家庭",
     "family_switch_adding_to": "添加到",
     "shopping_call_ask_families": "询问",
-    "family_switch_default": "默认"
+    "family_switch_default": "默认",
+    "family_take_shopping": "%1$s 正在购物",
+    "family_take_took": "%1$s 拿走了 %2$s 件物品",
+    "family_take_finished": "%1$s 已完成购物",
+    "family_take_stopped": "%1$s 放回了物品",
+    "family_take_bought": "已买 %1$s / %2$s",
+    "family_take_in_cart": "在购物车中，尚未开始购物",
+    "family_take_you": "你",
+    "family_take_page_title": "家庭购物",
+    "family_take_step_started": "%1$s 开始购物",
+    "family_take_step_done": "%1$s 已完成购物",
+    "family_take_not_yet": "尚未完成",
+    "family_take_items": "物品",
+    "family_take_not_bought": "未购买",
+    "family_take_total": "合计",
+    "family_take_so_far": "目前为止",
+    "family_take_gone": "此购物已不可用。"
   }
 }

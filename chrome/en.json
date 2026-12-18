@@ -1,5 +1,5 @@
 {
-  "version": 65,
+  "version": 66,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Search",
@@ -2342,6 +2342,22 @@
     "family_switch_choose": "Choose family",
     "family_switch_adding_to": "Adding to",
     "shopping_call_ask_families": "Ask",
-    "family_switch_default": "Default"
+    "family_switch_default": "Default",
+    "family_take_shopping": "%1$s is shopping",
+    "family_take_took": "%1$s took %2$s items",
+    "family_take_finished": "%1$s finished shopping",
+    "family_take_stopped": "%1$s put the items back",
+    "family_take_bought": "%1$s of %2$s bought",
+    "family_take_in_cart": "In the cart, not shopping yet",
+    "family_take_you": "You",
+    "family_take_page_title": "Family shopping",
+    "family_take_step_started": "%1$s started shopping",
+    "family_take_step_done": "%1$s finished shopping",
+    "family_take_not_yet": "Not finished yet",
+    "family_take_items": "Items",
+    "family_take_not_bought": "Not bought",
+    "family_take_total": "Total",
+    "family_take_so_far": "So far",
+    "family_take_gone": "This shopping trip is no longer available."
   }
 }

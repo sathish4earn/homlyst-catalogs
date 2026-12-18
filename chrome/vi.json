@@ -1,5 +1,5 @@
 {
-  "version": 64,
+  "version": 65,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Tìm kiếm",
@@ -2342,6 +2342,22 @@
     "family_switch_choose": "Chọn gia đình",
     "family_switch_adding_to": "Đang thêm vào",
     "shopping_call_ask_families": "Hỏi",
-    "family_switch_default": "Mặc định"
+    "family_switch_default": "Mặc định",
+    "family_take_shopping": "%1$s đang đi mua sắm",
+    "family_take_took": "%1$s đã lấy %2$s món",
+    "family_take_finished": "%1$s đã mua sắm xong",
+    "family_take_stopped": "%1$s đã trả lại các món",
+    "family_take_bought": "Đã mua %1$s trên %2$s",
+    "family_take_in_cart": "Trong giỏ, chưa bắt đầu mua",
+    "family_take_you": "Bạn",
+    "family_take_page_title": "Mua sắm gia đình",
+    "family_take_step_started": "%1$s bắt đầu mua sắm",
+    "family_take_step_done": "%1$s đã mua sắm xong",
+    "family_take_not_yet": "Chưa xong",
+    "family_take_items": "Các món",
+    "family_take_not_bought": "Chưa mua",
+    "family_take_total": "Tổng",
+    "family_take_so_far": "Đến giờ",
+    "family_take_gone": "Chuyến mua sắm này không còn nữa."
   }
 }
