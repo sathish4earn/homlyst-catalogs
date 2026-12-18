@@ -1,5 +1,5 @@
 {
-  "version": 67,
+  "version": 68,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "தேடு",
@@ -2358,6 +2358,7 @@
     "family_take_not_bought": "வாங்கவில்லை",
     "family_take_total": "மொத்தம்",
     "family_take_so_far": "இதுவரை",
-    "family_take_gone": "இந்த ஷாப்பிங் இனி கிடைக்கவில்லை."
+    "family_take_gone": "இந்த ஷாப்பிங் இனி கிடைக்கவில்லை.",
+    "share_moment_caption": "ஏதாவது சொல்லுங்கள் (விருப்பம்)"
   }
 }

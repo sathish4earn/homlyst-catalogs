@@ -1,5 +1,5 @@
 {
-  "version": 65,
+  "version": 66,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ค้นหา",
@@ -2358,6 +2358,7 @@
     "family_take_not_bought": "ไม่ได้ซื้อ",
     "family_take_total": "รวม",
     "family_take_so_far": "จนถึงตอนนี้",
-    "family_take_gone": "รายการซื้อของนี้ไม่มีแล้ว"
+    "family_take_gone": "รายการซื้อของนี้ไม่มีแล้ว",
+    "share_moment_caption": "พูดอะไรสักหน่อย (ไม่บังคับ)"
   }
 }

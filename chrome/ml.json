@@ -1,5 +1,5 @@
 {
-  "version": 65,
+  "version": 66,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "തിരയുക",
@@ -2358,6 +2358,7 @@
     "family_take_not_bought": "വാങ്ങിയില്ല",
     "family_take_total": "ആകെ",
     "family_take_so_far": "ഇതുവരെ",
-    "family_take_gone": "ഈ ഷോപ്പിംഗ് ഇനി ലഭ്യമല്ല."
+    "family_take_gone": "ഈ ഷോപ്പിംഗ് ഇനി ലഭ്യമല്ല.",
+    "share_moment_caption": "എന്തെങ്കിലും പറയൂ (ഐച്ഛികം)"
   }
 }

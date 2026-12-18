@@ -1,5 +1,5 @@
 {
-  "version": 65,
+  "version": 66,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Tìm kiếm",
@@ -2358,6 +2358,7 @@
     "family_take_not_bought": "Chưa mua",
     "family_take_total": "Tổng",
     "family_take_so_far": "Đến giờ",
-    "family_take_gone": "Chuyến mua sắm này không còn nữa."
+    "family_take_gone": "Chuyến mua sắm này không còn nữa.",
+    "share_moment_caption": "Viết gì đó (không bắt buộc)"
   }
 }

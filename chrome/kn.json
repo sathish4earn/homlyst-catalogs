@@ -1,5 +1,5 @@
 {
-  "version": 67,
+  "version": 68,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ಹುಡುಕಿ",
@@ -2358,6 +2358,7 @@
     "family_take_not_bought": "ಖರೀದಿಸಿಲ್ಲ",
     "family_take_total": "ಒಟ್ಟು",
     "family_take_so_far": "ಇಲ್ಲಿಯವರೆಗೆ",
-    "family_take_gone": "ಈ ಶಾಪಿಂಗ್ ಇನ್ನು ಲಭ್ಯವಿಲ್ಲ."
+    "family_take_gone": "ಈ ಶಾಪಿಂಗ್ ಇನ್ನು ಲಭ್ಯವಿಲ್ಲ.",
+    "share_moment_caption": "ಏನಾದರೂ ಹೇಳಿ (ಐಚ್ಛಿಕ)"
   }
 }

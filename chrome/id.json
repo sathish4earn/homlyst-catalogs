@@ -1,5 +1,5 @@
 {
-  "version": 65,
+  "version": 66,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Cari",
@@ -2358,6 +2358,7 @@
     "family_take_not_bought": "Tidak dibeli",
     "family_take_total": "Total",
     "family_take_so_far": "Sejauh ini",
-    "family_take_gone": "Belanja ini sudah tidak tersedia."
+    "family_take_gone": "Belanja ini sudah tidak tersedia.",
+    "share_moment_caption": "Tulis sesuatu (opsional)"
   }
 }
