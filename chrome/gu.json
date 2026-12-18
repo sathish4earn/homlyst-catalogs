@@ -1,5 +1,5 @@
 {
-  "version": 66,
+  "version": 67,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "શોધો",
@@ -2359,6 +2359,8 @@
     "family_take_total": "કુલ",
     "family_take_so_far": "અત્યાર સુધી",
     "family_take_gone": "આ ખરીદી હવે ઉપલબ્ધ નથી.",
-    "share_moment_caption": "કંઈક લખો (વૈકલ્પિક)"
+    "share_moment_caption": "કંઈક લખો (વૈકલ્પિક)",
+    "family_take_wait_start": "ખરીદી હજી શરૂ થઈ નથી",
+    "family_take_wait_done": "ખરીદી હજી પૂરી થઈ નથી"
   }
 }

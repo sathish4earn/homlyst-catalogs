@@ -1,5 +1,5 @@
 {
-  "version": 66,
+  "version": 67,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ਖੋਜੋ",
@@ -2359,6 +2359,8 @@
     "family_take_total": "ਕੁੱਲ",
     "family_take_so_far": "ਹੁਣ ਤੱਕ",
     "family_take_gone": "ਇਹ ਖਰੀਦਦਾਰੀ ਹੁਣ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।",
-    "share_moment_caption": "ਕੁਝ ਲਿਖੋ (ਵਿਕਲਪਿਕ)"
+    "share_moment_caption": "ਕੁਝ ਲਿਖੋ (ਵਿਕਲਪਿਕ)",
+    "family_take_wait_start": "ਖਰੀਦਦਾਰੀ ਅਜੇ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋਈ",
+    "family_take_wait_done": "ਖਰੀਦਦਾਰੀ ਅਜੇ ਪੂਰੀ ਨਹੀਂ ਹੋਈ"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "version": 68,
+  "version": 69,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "খুঁজুন",
@@ -2359,6 +2359,8 @@
     "family_take_total": "মোট",
     "family_take_so_far": "এখন পর্যন্ত",
     "family_take_gone": "এই কেনাকাটা আর পাওয়া যাচ্ছে না।",
-    "share_moment_caption": "কিছু লিখুন (ঐচ্ছিক)"
+    "share_moment_caption": "কিছু লিখুন (ঐচ্ছিক)",
+    "family_take_wait_start": "কেনাকাটা এখনও শুরু হয়নি",
+    "family_take_wait_done": "কেনাকাটা এখনও শেষ হয়নি"
   }
 }

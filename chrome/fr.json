@@ -1,5 +1,5 @@
 {
-  "version": 66,
+  "version": 67,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Rechercher",
@@ -2359,6 +2359,8 @@
     "family_take_total": "Total",
     "family_take_so_far": "Jusqu'ici",
     "family_take_gone": "Ces courses ne sont plus disponibles.",
-    "share_moment_caption": "Dites quelque chose (facultatif)"
+    "share_moment_caption": "Dites quelque chose (facultatif)",
+    "family_take_wait_start": "Les courses n'ont pas encore commencé",
+    "family_take_wait_done": "Les courses ne sont pas encore finies"
   }
 }
