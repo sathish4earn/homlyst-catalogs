@@ -1,5 +1,5 @@
 {
-  "version": 66,
+  "version": 67,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "খুঁজুন",
@@ -2342,6 +2342,22 @@
     "family_switch_choose": "পরিবার বেছে নিন",
     "family_switch_adding_to": "এতে যোগ করা হচ্ছে",
     "shopping_call_ask_families": "কাকে জিজ্ঞেস করবেন",
-    "family_switch_default": "ডিফল্ট"
+    "family_switch_default": "ডিফল্ট",
+    "family_take_shopping": "%1$s কেনাকাটা করছেন",
+    "family_take_took": "%1$s %2$sটি জিনিস নিয়েছেন",
+    "family_take_finished": "%1$s কেনাকাটা শেষ করেছেন",
+    "family_take_stopped": "%1$s জিনিসগুলো ফেরত রেখেছেন",
+    "family_take_bought": "%2$sটির মধ্যে %1$sটি কেনা হয়েছে",
+    "family_take_in_cart": "কার্টে আছে, কেনাকাটা এখনও শুরু হয়নি",
+    "family_take_you": "আপনি",
+    "family_take_page_title": "পরিবারের কেনাকাটা",
+    "family_take_step_started": "%1$s কেনাকাটা শুরু করেছেন",
+    "family_take_step_done": "%1$s কেনাকাটা শেষ করেছেন",
+    "family_take_not_yet": "এখনও শেষ হয়নি",
+    "family_take_items": "জিনিস",
+    "family_take_not_bought": "কেনা হয়নি",
+    "family_take_total": "মোট",
+    "family_take_so_far": "এখন পর্যন্ত",
+    "family_take_gone": "এই কেনাকাটা আর পাওয়া যাচ্ছে না।"
   }
 }

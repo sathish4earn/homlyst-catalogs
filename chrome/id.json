@@ -1,5 +1,5 @@
 {
-  "version": 64,
+  "version": 65,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Cari",
@@ -2342,6 +2342,22 @@
     "family_switch_choose": "Pilih keluarga",
     "family_switch_adding_to": "Menambahkan ke",
     "shopping_call_ask_families": "Tanya ke",
-    "family_switch_default": "Utama"
+    "family_switch_default": "Utama",
+    "family_take_shopping": "%1$s sedang belanja",
+    "family_take_took": "%1$s mengambil %2$s barang",
+    "family_take_finished": "%1$s selesai belanja",
+    "family_take_stopped": "%1$s mengembalikan barangnya",
+    "family_take_bought": "%1$s dari %2$s dibeli",
+    "family_take_in_cart": "Di keranjang, belum mulai belanja",
+    "family_take_you": "Anda",
+    "family_take_page_title": "Belanja keluarga",
+    "family_take_step_started": "%1$s mulai belanja",
+    "family_take_step_done": "%1$s selesai belanja",
+    "family_take_not_yet": "Belum selesai",
+    "family_take_items": "Barang",
+    "family_take_not_bought": "Tidak dibeli",
+    "family_take_total": "Total",
+    "family_take_so_far": "Sejauh ini",
+    "family_take_gone": "Belanja ini sudah tidak tersedia."
   }
 }

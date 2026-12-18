@@ -1,5 +1,5 @@
 {
-  "version": 64,
+  "version": 65,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ਖੋਜੋ",
@@ -2342,6 +2342,22 @@
     "family_switch_choose": "ਪਰਿਵਾਰ ਚੁਣੋ",
     "family_switch_adding_to": "ਇਸ ਵਿੱਚ ਜੋੜ ਰਹੇ ਹਾਂ",
     "shopping_call_ask_families": "ਕਿਸ ਨੂੰ ਪੁੱਛਣਾ ਹੈ",
-    "family_switch_default": "ਡਿਫ਼ਾਲਟ"
+    "family_switch_default": "ਡਿਫ਼ਾਲਟ",
+    "family_take_shopping": "%1$s ਖਰੀਦਦਾਰੀ ਕਰ ਰਹੇ ਹਨ",
+    "family_take_took": "%1$s ਨੇ %2$s ਚੀਜ਼ਾਂ ਲਈਆਂ",
+    "family_take_finished": "%1$s ਨੇ ਖਰੀਦਦਾਰੀ ਪੂਰੀ ਕੀਤੀ",
+    "family_take_stopped": "%1$s ਨੇ ਚੀਜ਼ਾਂ ਵਾਪਸ ਰੱਖ ਦਿੱਤੀਆਂ",
+    "family_take_bought": "%2$s ਵਿੱਚੋਂ %1$s ਖਰੀਦੀਆਂ",
+    "family_take_in_cart": "ਕਾਰਟ ਵਿੱਚ ਹੈ, ਖਰੀਦਦਾਰੀ ਅਜੇ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋਈ",
+    "family_take_you": "ਤੁਸੀਂ",
+    "family_take_page_title": "ਪਰਿਵਾਰ ਦੀ ਖਰੀਦਦਾਰੀ",
+    "family_take_step_started": "%1$s ਨੇ ਖਰੀਦਦਾਰੀ ਸ਼ੁਰੂ ਕੀਤੀ",
+    "family_take_step_done": "%1$s ਨੇ ਖਰੀਦਦਾਰੀ ਪੂਰੀ ਕੀਤੀ",
+    "family_take_not_yet": "ਅਜੇ ਪੂਰੀ ਨਹੀਂ ਹੋਈ",
+    "family_take_items": "ਚੀਜ਼ਾਂ",
+    "family_take_not_bought": "ਨਹੀਂ ਖਰੀਦੀ",
+    "family_take_total": "ਕੁੱਲ",
+    "family_take_so_far": "ਹੁਣ ਤੱਕ",
+    "family_take_gone": "ਇਹ ਖਰੀਦਦਾਰੀ ਹੁਣ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।"
   }
 }
