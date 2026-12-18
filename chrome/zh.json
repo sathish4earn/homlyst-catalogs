@@ -1,5 +1,5 @@
 {
-  "version": 66,
+  "version": 67,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "搜索",
@@ -2359,6 +2359,8 @@
     "family_take_total": "合计",
     "family_take_so_far": "目前为止",
     "family_take_gone": "此购物已不可用。",
-    "share_moment_caption": "说点什么（可选）"
+    "share_moment_caption": "说点什么（可选）",
+    "family_take_wait_start": "还没开始购物",
+    "family_take_wait_done": "还没买完"
   }
 }

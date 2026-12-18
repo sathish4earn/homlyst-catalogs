@@ -1,5 +1,5 @@
 {
-  "version": 66,
+  "version": 67,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ଖୋଜନ୍ତୁ",
@@ -2359,6 +2359,8 @@
     "family_take_total": "ମୋଟ",
     "family_take_so_far": "ଏପର୍ଯ୍ୟନ୍ତ",
     "family_take_gone": "ଏହି କିଣାକିଣି ଆଉ ଉପଲବ୍ଧ ନାହିଁ।",
-    "share_moment_caption": "କିଛି ଲେଖନ୍ତୁ (ଇଚ୍ଛାଧୀନ)"
+    "share_moment_caption": "କିଛି ଲେଖନ୍ତୁ (ଇଚ୍ଛାଧୀନ)",
+    "family_take_wait_start": "କିଣାକିଣି ଏପର୍ଯ୍ୟନ୍ତ ଆରମ୍ଭ ହୋଇନାହିଁ",
+    "family_take_wait_done": "କିଣାକିଣି ଏପର୍ଯ୍ୟନ୍ତ ଶେଷ ହୋଇନାହିଁ"
   }
 }
