@@ -2398,6 +2398,8 @@
     "live_not_now": "Nanti saja",
     "live_no_location": "Lokasimu tidak ditemukan. Nyalakan lokasi lalu coba lagi.",
     "live_failed": "Tidak bisa mulai. Periksa internet lalu coba lagi.",
-    "live_follow": "Ketuk untuk mengikuti di peta"
+    "live_follow": "Ketuk untuk mengikuti di peta",
+    "reminder_set_notif_title": "⏰ %1$s akan berbelanja daftarmu",
+    "workflow_reminder_set": "⏰ %1$s akan berbelanja daftarmu · %2$s"
   }
 }

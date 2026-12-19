@@ -2398,6 +2398,8 @@
     "live_not_now": "以后再说",
     "live_no_location": "找不到你的位置。请打开定位后重试。",
     "live_failed": "无法开始。请检查网络后重试。",
-    "live_follow": "点按在地图上查看"
+    "live_follow": "点按在地图上查看",
+    "reminder_set_notif_title": "⏰ %1$s会去买你的清单",
+    "workflow_reminder_set": "⏰ %1$s会去买你的清单 · %2$s"
   }
 }

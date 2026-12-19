@@ -2398,6 +2398,8 @@
     "live_not_now": "Ahora no",
     "live_no_location": "No pudimos saber dónde estás. Activa la ubicación e inténtalo de nuevo.",
     "live_failed": "No se pudo empezar. Revisa internet e inténtalo de nuevo.",
-    "live_follow": "Toca para seguir en el mapa"
+    "live_follow": "Toca para seguir en el mapa",
+    "reminder_set_notif_title": "⏰ %1$s hará la compra de tu lista",
+    "workflow_reminder_set": "⏰ %1$s hará la compra de tu lista · %2$s"
   }
 }

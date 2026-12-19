@@ -2398,6 +2398,8 @@
     "live_not_now": "Để sau",
     "live_no_location": "Không tìm được vị trí của bạn. Bật vị trí rồi thử lại.",
     "live_failed": "Không bắt đầu được. Kiểm tra internet rồi thử lại.",
-    "live_follow": "Chạm để theo dõi trên bản đồ"
+    "live_follow": "Chạm để theo dõi trên bản đồ",
+    "reminder_set_notif_title": "⏰ %1$s sẽ đi mua theo danh sách của bạn",
+    "workflow_reminder_set": "⏰ %1$s sẽ đi mua theo danh sách của bạn · %2$s"
   }
 }
