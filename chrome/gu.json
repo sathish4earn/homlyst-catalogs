@@ -1,5 +1,5 @@
 {
-  "version": 69,
+  "version": 70,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "શોધો",
@@ -2398,6 +2398,8 @@
     "live_not_now": "હમણાં નહીં",
     "live_no_location": "તમે ક્યાં છો તે મળ્યું નહીં. લોકેશન ચાલુ કરીને ફરી પ્રયાસ કરો.",
     "live_failed": "શરૂ ન થઈ શક્યું. ઇન્ટરનેટ તપાસો અને ફરી પ્રયાસ કરો.",
-    "live_follow": "નકશા પર જોવા માટે ટેપ કરો"
+    "live_follow": "નકશા પર જોવા માટે ટેપ કરો",
+    "reminder_set_notif_title": "⏰ %1$s તમારી યાદીની ખરીદી કરશે",
+    "workflow_reminder_set": "⏰ %1$s તમારી યાદીની ખરીદી કરશે · %2$s"
   }
 }

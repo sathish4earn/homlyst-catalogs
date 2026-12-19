@@ -1,5 +1,5 @@
 {
-  "version": 69,
+  "version": 70,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Buscar",
@@ -2398,6 +2398,8 @@
     "live_not_now": "Agora não",
     "live_no_location": "Não conseguimos achar onde você está. Ative a localização e tente de novo.",
     "live_failed": "Não foi possível começar. Verifique a internet e tente de novo.",
-    "live_follow": "Toque para acompanhar no mapa"
+    "live_follow": "Toque para acompanhar no mapa",
+    "reminder_set_notif_title": "⏰ %1$s vai fazer as compras da sua lista",
+    "workflow_reminder_set": "⏰ %1$s vai fazer as compras da sua lista · %2$s"
   }
 }
