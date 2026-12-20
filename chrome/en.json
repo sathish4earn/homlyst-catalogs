@@ -1,5 +1,5 @@
 {
-  "version": 72,
+  "version": 73,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Search",
@@ -2444,6 +2444,9 @@
     "ti_delete": "Delete",
     "ti_delete_title": "Delete your status?",
     "ti_week": "This week in our family",
-    "ti_steps": "%1$s steps today"
+    "ti_steps": "%1$s steps today",
+    "live_fgs_channel": "Sharing your way home",
+    "live_fgs_title": "Sharing your way home",
+    "live_fgs_text": "Your family can follow you on the map until you reach home."
   }
 }
