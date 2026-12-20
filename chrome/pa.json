@@ -1,5 +1,5 @@
 {
-  "version": 71,
+  "version": 72,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "ਖੋਜੋ",
@@ -2444,6 +2444,9 @@
     "ti_delete": "ਮਿਟਾਓ",
     "ti_delete_title": "ਆਪਣਾ ਸਟੇਟਸ ਮਿਟਾਉਣਾ ਹੈ?",
     "ti_week": "ਇਸ ਹਫ਼ਤੇ ਸਾਡੇ ਪਰਿਵਾਰ ਵਿੱਚ",
-    "ti_steps": "ਅੱਜ %1$s ਕਦਮ"
+    "ti_steps": "ਅੱਜ %1$s ਕਦਮ",
+    "ti_save_moment": "ਪਲ ਵਿੱਚ ਸੰਭਾਲੋ",
+    "ti_saved_moment": "ਪਲ ਵਿੱਚ ਸੰਭਾਲਿਆ",
+    "ti_save_failed": "ਸੰਭਾਲ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਇੰਟਰਨੈੱਟ ਜਾਂਚੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
   }
 }

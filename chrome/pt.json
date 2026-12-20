@@ -1,5 +1,5 @@
 {
-  "version": 71,
+  "version": 72,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Buscar",
@@ -2444,6 +2444,9 @@
     "ti_delete": "Excluir",
     "ti_delete_title": "Excluir seu status?",
     "ti_week": "Esta semana na nossa família",
-    "ti_steps": "%1$s passos hoje"
+    "ti_steps": "%1$s passos hoje",
+    "ti_save_moment": "Salvar em Momentos",
+    "ti_saved_moment": "Salvo em Momentos",
+    "ti_save_failed": "Não foi possível salvar. Verifique a internet e tente de novo."
   }
 }

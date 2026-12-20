@@ -1,5 +1,5 @@
 {
-  "version": 73,
+  "version": 74,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "খুঁজুন",
@@ -2444,6 +2444,9 @@
     "ti_delete": "মুছুন",
     "ti_delete_title": "আপনার স্ট্যাটাস মুছবেন?",
     "ti_week": "এই সপ্তাহে আমাদের পরিবারে",
-    "ti_steps": "আজ %1$s পা"
+    "ti_steps": "আজ %1$s পা",
+    "ti_save_moment": "মুহূর্তে সেভ করুন",
+    "ti_saved_moment": "মুহূর্তে সেভ হয়েছে",
+    "ti_save_failed": "সেভ করা যায়নি। ইন্টারনেট দেখে আবার চেষ্টা করুন।"
   }
 }
