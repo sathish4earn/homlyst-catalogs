@@ -1,5 +1,5 @@
 {
-  "version": 73,
+  "version": 74,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "शोधा",
@@ -2444,6 +2444,9 @@
     "ti_delete": "हटवा",
     "ti_delete_title": "तुमचा स्टेटस हटवायचा?",
     "ti_week": "या आठवड्यात आमच्या कुटुंबात",
-    "ti_steps": "आज %1$s पावलं"
+    "ti_steps": "आज %1$s पावलं",
+    "ti_save_moment": "क्षणांमध्ये जतन करा",
+    "ti_saved_moment": "क्षणांमध्ये जतन केलं",
+    "ti_save_failed": "जतन झालं नाही. इंटरनेट तपासा आणि पुन्हा प्रयत्न करा."
   }
 }

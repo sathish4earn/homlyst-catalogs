@@ -1,5 +1,5 @@
 {
-  "version": 71,
+  "version": 72,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "搜索",
@@ -2444,6 +2444,9 @@
     "ti_delete": "删除",
     "ti_delete_title": "删除你的状态？",
     "ti_week": "本周我们家",
-    "ti_steps": "今天 %1$s 步"
+    "ti_steps": "今天 %1$s 步",
+    "ti_save_moment": "保存到时刻",
+    "ti_saved_moment": "已保存到时刻",
+    "ti_save_failed": "保存失败。请检查网络后重试。"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "version": 71,
+  "version": 72,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Cari",
@@ -2444,6 +2444,9 @@
     "ti_delete": "Padam",
     "ti_delete_title": "Padam status anda?",
     "ti_week": "Minggu ini dalam keluarga kami",
-    "ti_steps": "%1$s langkah hari ini"
+    "ti_steps": "%1$s langkah hari ini",
+    "ti_save_moment": "Simpan ke Detik",
+    "ti_saved_moment": "Disimpan dalam Detik",
+    "ti_save_failed": "Tidak dapat menyimpan. Semak internet dan cuba lagi."
   }
 }

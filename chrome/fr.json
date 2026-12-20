@@ -1,5 +1,5 @@
 {
-  "version": 71,
+  "version": 72,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Rechercher",
@@ -2444,6 +2444,9 @@
     "ti_delete": "Supprimer",
     "ti_delete_title": "Supprimer votre statut ?",
     "ti_week": "Cette semaine dans notre famille",
-    "ti_steps": "%1$s pas aujourd'hui"
+    "ti_steps": "%1$s pas aujourd'hui",
+    "ti_save_moment": "Enregistrer dans Moments",
+    "ti_saved_moment": "Enregistré dans Moments",
+    "ti_save_failed": "Impossible d'enregistrer. Vérifiez Internet et réessayez."
   }
 }

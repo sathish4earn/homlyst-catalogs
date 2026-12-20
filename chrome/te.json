@@ -1,5 +1,5 @@
 {
-  "version": 73,
+  "version": 74,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "వెతకు",
@@ -2444,6 +2444,9 @@
     "ti_delete": "తొలగించు",
     "ti_delete_title": "మీ స్టేటస్ తొలగించాలా?",
     "ti_week": "ఈ వారం మా కుటుంబంలో",
-    "ti_steps": "ఈ రోజు %1$s అడుగులు"
+    "ti_steps": "ఈ రోజు %1$s అడుగులు",
+    "ti_save_moment": "క్షణాలలో సేవ్ చేయండి",
+    "ti_saved_moment": "క్షణాలలో సేవ్ అయింది",
+    "ti_save_failed": "సేవ్ కాలేదు. ఇంటర్నెట్ చూసి మళ్ళీ ప్రయత్నించండి."
   }
 }

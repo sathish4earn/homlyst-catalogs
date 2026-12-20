@@ -1,5 +1,5 @@
 {
-  "version": 71,
+  "version": 72,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "શોધો",
@@ -2444,6 +2444,9 @@
     "ti_delete": "કાઢી નાખો",
     "ti_delete_title": "તમારું સ્ટેટસ કાઢી નાખવું છે?",
     "ti_week": "આ અઠવાડિયે અમારા પરિવારમાં",
-    "ti_steps": "આજે %1$s પગલાં"
+    "ti_steps": "આજે %1$s પગલાં",
+    "ti_save_moment": "પળોમાં સાચવો",
+    "ti_saved_moment": "પળોમાં સાચવ્યું",
+    "ti_save_failed": "સાચવી ન શકાયું. ઇન્ટરનેટ તપાસો અને ફરી પ્રયાસ કરો."
   }
 }
