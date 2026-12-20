@@ -1,5 +1,5 @@
 {
-  "version": 73,
+  "version": 74,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Tìm kiếm",
@@ -2450,6 +2450,7 @@
     "ti_save_failed": "Không lưu được. Kiểm tra mạng và thử lại.",
     "live_fgs_channel": "Đang chia sẻ đường về nhà",
     "live_fgs_title": "Đang chia sẻ đường về nhà",
-    "live_fgs_text": "Gia đình có thể theo dõi bạn trên bản đồ cho đến khi bạn về đến nhà."
+    "live_fgs_text": "Gia đình có thể theo dõi bạn trên bản đồ cho đến khi bạn về đến nhà.",
+    "myhome_wheel_open": "Chuyển đến trang"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "version": 73,
+  "version": 74,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Search",
@@ -2447,6 +2447,7 @@
     "ti_steps": "%1$s steps today",
     "live_fgs_channel": "Sharing your way home",
     "live_fgs_title": "Sharing your way home",
-    "live_fgs_text": "Your family can follow you on the map until you reach home."
+    "live_fgs_text": "Your family can follow you on the map until you reach home.",
+    "myhome_wheel_open": "Jump to a page"
   }
 }

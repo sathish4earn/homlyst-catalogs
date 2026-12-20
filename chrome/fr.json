@@ -1,5 +1,5 @@
 {
-  "version": 73,
+  "version": 74,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Rechercher",
@@ -2450,6 +2450,7 @@
     "ti_save_failed": "Impossible d'enregistrer. Vérifiez Internet et réessayez.",
     "live_fgs_channel": "Partage de votre trajet vers la maison",
     "live_fgs_title": "Partage de votre trajet vers la maison",
-    "live_fgs_text": "Votre famille peut vous suivre sur la carte jusqu'à votre arrivée à la maison."
+    "live_fgs_text": "Votre famille peut vous suivre sur la carte jusqu'à votre arrivée à la maison.",
+    "myhome_wheel_open": "Aller à une page"
   }
 }
