@@ -1,5 +1,5 @@
 {
-  "version": 72,
+  "version": 73,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Buscar",
@@ -2447,6 +2447,9 @@
     "ti_steps": "%1$s pasos hoy",
     "ti_save_moment": "Guardar en Momentos",
     "ti_saved_moment": "Guardado en Momentos",
-    "ti_save_failed": "No se pudo guardar. Revisa internet e inténtalo de nuevo."
+    "ti_save_failed": "No se pudo guardar. Revisa internet e inténtalo de nuevo.",
+    "live_fgs_channel": "Compartiendo tu camino a casa",
+    "live_fgs_title": "Compartiendo tu camino a casa",
+    "live_fgs_text": "Tu familia puede seguirte en el mapa hasta que llegues a casa."
   }
 }

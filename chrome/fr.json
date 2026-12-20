@@ -1,5 +1,5 @@
 {
-  "version": 72,
+  "version": 73,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Rechercher",
@@ -2447,6 +2447,9 @@
     "ti_steps": "%1$s pas aujourd'hui",
     "ti_save_moment": "Enregistrer dans Moments",
     "ti_saved_moment": "Enregistré dans Moments",
-    "ti_save_failed": "Impossible d'enregistrer. Vérifiez Internet et réessayez."
+    "ti_save_failed": "Impossible d'enregistrer. Vérifiez Internet et réessayez.",
+    "live_fgs_channel": "Partage de votre trajet vers la maison",
+    "live_fgs_title": "Partage de votre trajet vers la maison",
+    "live_fgs_text": "Votre famille peut vous suivre sur la carte jusqu'à votre arrivée à la maison."
   }
 }

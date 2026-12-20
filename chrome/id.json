@@ -1,5 +1,5 @@
 {
-  "version": 72,
+  "version": 73,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Cari",
@@ -2447,6 +2447,9 @@
     "ti_steps": "%1$s langkah hari ini",
     "ti_save_moment": "Simpan ke Momen",
     "ti_saved_moment": "Tersimpan di Momen",
-    "ti_save_failed": "Gagal menyimpan. Periksa internet dan coba lagi."
+    "ti_save_failed": "Gagal menyimpan. Periksa internet dan coba lagi.",
+    "live_fgs_channel": "Membagikan perjalanan pulang",
+    "live_fgs_title": "Membagikan perjalanan pulang",
+    "live_fgs_text": "Keluarga Anda bisa mengikuti Anda di peta sampai Anda tiba di rumah."
   }
 }

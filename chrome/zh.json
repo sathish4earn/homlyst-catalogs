@@ -1,5 +1,5 @@
 {
-  "version": 72,
+  "version": 73,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "搜索",
@@ -2447,6 +2447,9 @@
     "ti_steps": "今天 %1$s 步",
     "ti_save_moment": "保存到时刻",
     "ti_saved_moment": "已保存到时刻",
-    "ti_save_failed": "保存失败。请检查网络后重试。"
+    "ti_save_failed": "保存失败。请检查网络后重试。",
+    "live_fgs_channel": "正在分享回家的路",
+    "live_fgs_title": "正在分享回家的路",
+    "live_fgs_text": "到家之前，家人可以在地图上看到你。"
   }
 }
