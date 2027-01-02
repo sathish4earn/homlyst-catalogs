@@ -1,5 +1,5 @@
 {
-  "version": 76,
+  "version": 77,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Cari",
@@ -3177,6 +3177,30 @@
     "gc_closed_ours": "Sekarang orang lain tidak melihat lingkaran Anda.",
     "gc_never_list": "Keluarga yang tidak ingin Anda lihat",
     "gc_show_again": "Tampilkan lagi",
-    "fc_remove_body": "%1$s akan keluar dari Lingkaran Keluarga Anda. Kabar, komentar, dan obrolan Anda dengan mereka akan disembunyikan dari kedua keluarga."
+    "fc_remove_body": "%1$s akan keluar dari Lingkaran Keluarga Anda. Kabar, komentar, dan obrolan Anda dengan mereka akan disembunyikan dari kedua keluarga.",
+    "gc_relative_circle": "Lingkaran kerabat saya",
+    "ep_plan_together": "Rencanakan bersama",
+    "ep_invite_guests": "Undang tamu",
+    "ep_guests_tip": "Keluarga dari lingkaran Anda, atau satu orang",
+    "eg_tab_person": "Satu orang",
+    "eg_pick_first": "Pilih seseorang dulu.",
+    "eg_no_family_yet": "Belum ada keluarga di lingkaran Anda. Ketuk \"Satu orang\" untuk mengundang seseorang.",
+    "eg_person_intro": "Hanya orang ini yang diundang. Undangan masuk di HomLyst mereka, atau Anda mengirim tautan.",
+    "eg_person_hint": "Cari kontak atau ketik nama",
+    "eg_contacts_button": "Pilih dari kontak",
+    "eg_contacts_no": "HomLyst tidak bisa melihat kontak Anda. Izinkan di pengaturan ponsel, atau cukup ketik nama.",
+    "eg_contacts_none": "Tidak ada kontak dengan nama ini.",
+    "eg_add_name": "Tambah %1$s",
+    "eg_whatsapp": "Kirim lewat WhatsApp",
+    "eg_in_app": "Sudah masuk di HomLyst",
+    "eg_already": "Sudah diundang, sendiri atau bersama keluarga: %1$s",
+    "eg_send_rest": "Sekarang kirim tautan ke mereka yang tidak punya HomLyst.",
+    "eg_invites_you": "mengundang Anda",
+    "eg_change_later": "Anda bisa mengubah jawaban kapan saja.",
+    "eg_send_my_answer": "Kirim jawaban saya",
+    "cf_bad_words": "Beberapa kata ini tidak diizinkan di Lingkaran Keluarga. Ubah dulu, lalu coba lagi.",
+    "cf_stopped_title": "Lingkaran Keluarga ditutup untuk Anda",
+    "cf_stopped_body": "Sesuatu yang Anda bagikan dilaporkan dan sudah kami periksa. Ruang Keluarga Anda sendiri dan daftar Anda tetap berfungsi seperti biasa.",
+    "cf_stopped_write": "Apakah ini keliru? Tulis ke %1$s."
   }
 }

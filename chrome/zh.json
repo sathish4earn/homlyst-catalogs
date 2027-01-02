@@ -1,5 +1,5 @@
 {
-  "version": 76,
+  "version": 77,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "搜索",
@@ -3177,6 +3177,30 @@
     "gc_closed_ours": "目前其他人看不到你的家庭圈。",
     "gc_never_list": "你不想看到的家庭",
     "gc_show_again": "再次显示",
-    "fc_remove_body": "%1$s 将离开你的家庭圈。你与他们之间的动态、评论和聊天将对两个家庭隐藏。"
+    "fc_remove_body": "%1$s 将离开你的家庭圈。你与他们之间的动态、评论和聊天将对两个家庭隐藏。",
+    "gc_relative_circle": "我的亲戚圈",
+    "ep_plan_together": "一起筹划",
+    "ep_invite_guests": "邀请客人",
+    "ep_guests_tip": "家庭圈里的家庭，或某一个人",
+    "eg_tab_person": "一个人",
+    "eg_pick_first": "请先选择一个人。",
+    "eg_no_family_yet": "你的家庭圈里还没有家庭。点按“一个人”来邀请某人。",
+    "eg_person_intro": "只邀请这个人。对方会在 HomLyst 中收到邀请，或由你发送链接。",
+    "eg_person_hint": "搜索联系人，或输入姓名",
+    "eg_contacts_button": "从通讯录选择",
+    "eg_contacts_no": "HomLyst 无法查看你的通讯录。请在手机设置中允许，或直接输入姓名。",
+    "eg_contacts_none": "没有这个名字的联系人。",
+    "eg_add_name": "添加 %1$s",
+    "eg_whatsapp": "用 WhatsApp 发送",
+    "eg_in_app": "已在 HomLyst 中收到",
+    "eg_already": "之前已邀请（单独或随家庭）：%1$s",
+    "eg_send_rest": "现在把链接发给没有 HomLyst 的人。",
+    "eg_invites_you": "邀请你",
+    "eg_change_later": "你可以随时更改回复。",
+    "eg_send_my_answer": "发送我的回复",
+    "cf_bad_words": "其中有些词语不允许在家庭圈中使用。请修改后重试。",
+    "cf_stopped_title": "家庭圈已对你关闭",
+    "cf_stopped_body": "你分享的某些内容被举报，我们已查看。你自己的家庭空间和清单仍可照常使用。",
+    "cf_stopped_write": "这是误会吗？请写信给 %1$s。"
   }
 }

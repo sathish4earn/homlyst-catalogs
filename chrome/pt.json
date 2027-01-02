@@ -1,5 +1,5 @@
 {
-  "version": 76,
+  "version": 77,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Buscar",
@@ -3177,6 +3177,30 @@
     "gc_closed_ours": "Agora os outros não veem seu círculo.",
     "gc_never_list": "Famílias que você não quer ver",
     "gc_show_again": "Mostrar de novo",
-    "fc_remove_body": "%1$s sairá do seu Círculo da Família. Suas novidades, comentários e chat com essa família ficarão ocultos para as duas famílias."
+    "fc_remove_body": "%1$s sairá do seu Círculo da Família. Suas novidades, comentários e chat com essa família ficarão ocultos para as duas famílias.",
+    "gc_relative_circle": "Meu círculo de parentes",
+    "ep_plan_together": "Planejar juntos",
+    "ep_invite_guests": "Convidar pessoas",
+    "ep_guests_tip": "Famílias do seu círculo, ou uma pessoa",
+    "eg_tab_person": "Uma pessoa",
+    "eg_pick_first": "Escolha alguém primeiro.",
+    "eg_no_family_yet": "Ainda não há famílias no seu círculo. Toque em \"Uma pessoa\" para convidar alguém.",
+    "eg_person_intro": "Só esta pessoa é convidada. Ela recebe no HomLyst, ou você envia um link.",
+    "eg_person_hint": "Busque um contato ou digite um nome",
+    "eg_contacts_button": "Escolher dos contatos",
+    "eg_contacts_no": "O HomLyst não consegue ver seus contatos. Permita nas configurações do celular, ou apenas digite um nome.",
+    "eg_contacts_none": "Nenhum contato com este nome.",
+    "eg_add_name": "Adicionar %1$s",
+    "eg_whatsapp": "Enviar pelo WhatsApp",
+    "eg_in_app": "Recebeu no HomLyst",
+    "eg_already": "Convite já enviado, só para a pessoa ou com a família: %1$s",
+    "eg_send_rest": "Agora envie o link para quem não tem o HomLyst.",
+    "eg_invites_you": "convida você",
+    "eg_change_later": "Você pode mudar sua resposta a qualquer momento.",
+    "eg_send_my_answer": "Enviar minha resposta",
+    "cf_bad_words": "Algumas destas palavras não são permitidas no Círculo da Família. Troque-as e tente de novo.",
+    "cf_stopped_title": "O Círculo da Família está fechado para você",
+    "cf_stopped_body": "Algo que você compartilhou foi denunciado e nós verificamos. Seu próprio Espaço da Família e suas listas funcionam como antes.",
+    "cf_stopped_write": "É um engano? Escreva para %1$s."
   }
 }
