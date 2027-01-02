@@ -1,5 +1,5 @@
 {
-  "version": 76,
+  "version": 77,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Search",
@@ -3177,6 +3177,30 @@
     "gc_closed_ours": "Others do not see your circle now.",
     "gc_never_list": "Families you do not want to see",
     "gc_show_again": "Show again",
-    "fc_remove_body": "%1$s will leave your Family Circle. Your news, comments and chat with them will be hidden from both families."
+    "fc_remove_body": "%1$s will leave your Family Circle. Your news, comments and chat with them will be hidden from both families.",
+    "gc_relative_circle": "My relative circle",
+    "ep_plan_together": "Plan together",
+    "ep_invite_guests": "Invite guests",
+    "ep_guests_tip": "Families from your circle, or one person",
+    "eg_tab_person": "One person",
+    "eg_pick_first": "Choose someone first.",
+    "eg_no_family_yet": "No families in your circle yet. Tap One person to invite someone.",
+    "eg_person_intro": "Only this person is invited. They get it in HomLyst, or you send them a link.",
+    "eg_person_hint": "Search a contact, or type a name",
+    "eg_contacts_button": "Choose from contacts",
+    "eg_contacts_no": "HomLyst can't see your contacts. Allow it in the phone's settings, or just type a name.",
+    "eg_contacts_none": "No contact with this name.",
+    "eg_add_name": "Add %1$s",
+    "eg_whatsapp": "Send on WhatsApp",
+    "eg_in_app": "Has it in HomLyst",
+    "eg_already": "Already invited, alone or with the family: %1$s",
+    "eg_send_rest": "Now send the link to those who don't have HomLyst.",
+    "eg_invites_you": "invites you",
+    "eg_change_later": "You can change your answer at any time.",
+    "eg_send_my_answer": "Send my answer",
+    "cf_bad_words": "Some of these words are not allowed in Family Circle. Please change them and try again.",
+    "cf_stopped_title": "Family Circle is closed for you",
+    "cf_stopped_body": "Something you shared was reported, and we looked at it. Your own Family Space and your lists work as before.",
+    "cf_stopped_write": "Is this a mistake? Please write to %1$s."
   }
 }

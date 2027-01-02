@@ -1,5 +1,5 @@
 {
-  "version": 76,
+  "version": 77,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Cari",
@@ -3177,6 +3177,30 @@
     "gc_closed_ours": "Orang lain tidak melihat bulatan anda sekarang.",
     "gc_never_list": "Keluarga yang anda tidak mahu lihat",
     "gc_show_again": "Tunjuk semula",
-    "fc_remove_body": "%1$s akan meninggalkan Bulatan Keluarga anda. Berita, komen dan sembang anda dengan mereka akan disembunyikan daripada kedua-dua keluarga."
+    "fc_remove_body": "%1$s akan meninggalkan Bulatan Keluarga anda. Berita, komen dan sembang anda dengan mereka akan disembunyikan daripada kedua-dua keluarga.",
+    "gc_relative_circle": "Bulatan saudara-mara saya",
+    "ep_plan_together": "Rancang bersama",
+    "ep_invite_guests": "Jemput tetamu",
+    "ep_guests_tip": "Keluarga dalam bulatan anda, atau seorang sahaja",
+    "eg_tab_person": "Seorang",
+    "eg_pick_first": "Pilih seseorang dahulu.",
+    "eg_no_family_yet": "Belum ada keluarga dalam bulatan anda. Ketik \"Seorang\" untuk menjemput seseorang.",
+    "eg_person_intro": "Hanya orang ini dijemput. Mereka menerimanya dalam HomLyst, atau anda menghantar pautan.",
+    "eg_person_hint": "Cari kenalan atau taip nama",
+    "eg_contacts_button": "Pilih daripada kenalan",
+    "eg_contacts_no": "HomLyst tidak dapat melihat kenalan anda. Benarkan dalam tetapan telefon, atau taip nama sahaja.",
+    "eg_contacts_none": "Tiada kenalan dengan nama ini.",
+    "eg_add_name": "Tambah %1$s",
+    "eg_whatsapp": "Hantar melalui WhatsApp",
+    "eg_in_app": "Sudah diterima dalam HomLyst",
+    "eg_already": "Sudah dijemput, seorang diri atau bersama keluarga: %1$s",
+    "eg_send_rest": "Sekarang hantar pautan kepada mereka yang tiada HomLyst.",
+    "eg_invites_you": "menjemput anda",
+    "eg_change_later": "Anda boleh mengubah jawapan pada bila-bila masa.",
+    "eg_send_my_answer": "Hantar jawapan saya",
+    "cf_bad_words": "Sebahagian perkataan ini tidak dibenarkan dalam Bulatan Keluarga. Sila ubah dan cuba lagi.",
+    "cf_stopped_title": "Bulatan Keluarga ditutup untuk anda",
+    "cf_stopped_body": "Sesuatu yang anda kongsi telah dilaporkan dan kami sudah menyemaknya. Ruang Keluarga anda sendiri dan senarai anda berfungsi seperti biasa.",
+    "cf_stopped_write": "Adakah ini satu kesilapan? Sila tulis kepada %1$s."
   }
 }

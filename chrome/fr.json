@@ -1,5 +1,5 @@
 {
-  "version": 76,
+  "version": 77,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Rechercher",
@@ -3177,6 +3177,30 @@
     "gc_closed_ours": "Les autres ne voient pas votre cercle pour l'instant.",
     "gc_never_list": "Familles que vous ne voulez pas voir",
     "gc_show_again": "Afficher à nouveau",
-    "fc_remove_body": "%1$s quittera votre Cercle Familial. Vos nouvelles, commentaires et chat avec cette famille seront masqués pour les deux familles."
+    "fc_remove_body": "%1$s quittera votre Cercle Familial. Vos nouvelles, commentaires et chat avec cette famille seront masqués pour les deux familles.",
+    "gc_relative_circle": "Mon cercle de parenté",
+    "ep_plan_together": "Organiser ensemble",
+    "ep_invite_guests": "Inviter du monde",
+    "ep_guests_tip": "Des familles de votre cercle, ou une personne",
+    "eg_tab_person": "Une personne",
+    "eg_pick_first": "Choisissez d'abord quelqu'un.",
+    "eg_no_family_yet": "Aucune famille dans votre cercle. Touchez « Une personne » pour inviter quelqu'un.",
+    "eg_person_intro": "Seule cette personne est invitée. Elle reçoit l'invitation dans HomLyst, ou vous lui envoyez un lien.",
+    "eg_person_hint": "Cherchez un contact ou écrivez un nom",
+    "eg_contacts_button": "Choisir dans les contacts",
+    "eg_contacts_no": "HomLyst ne peut pas voir vos contacts. Autorisez-le dans les réglages du téléphone, ou écrivez simplement un nom.",
+    "eg_contacts_none": "Aucun contact avec ce nom.",
+    "eg_add_name": "Ajouter %1$s",
+    "eg_whatsapp": "Envoyer par WhatsApp",
+    "eg_in_app": "Reçu dans HomLyst",
+    "eg_already": "Invitation déjà envoyée, seul ou avec la famille : %1$s",
+    "eg_send_rest": "Envoyez maintenant le lien aux personnes qui n'ont pas HomLyst.",
+    "eg_invites_you": "vous invite",
+    "eg_change_later": "Vous pouvez changer votre réponse à tout moment.",
+    "eg_send_my_answer": "Envoyer ma réponse",
+    "cf_bad_words": "Certains de ces mots ne sont pas autorisés dans Cercle Familial. Changez-les et réessayez.",
+    "cf_stopped_title": "Cercle Familial est fermé pour vous",
+    "cf_stopped_body": "Un contenu que vous avez partagé a été signalé et nous l'avons examiné. Votre propre Espace Famille et vos listes fonctionnent comme avant.",
+    "cf_stopped_write": "Est-ce une erreur ? Écrivez à %1$s."
   }
 }

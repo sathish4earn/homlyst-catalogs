@@ -1,5 +1,5 @@
 {
-  "version": 76,
+  "version": 77,
   "strings": {
     "app_name": "HomLyst",
     "nav_search": "Buscar",
@@ -3177,6 +3177,30 @@
     "gc_closed_ours": "Ahora los demás no ven tu círculo.",
     "gc_never_list": "Familias que no quieres ver",
     "gc_show_again": "Mostrar de nuevo",
-    "fc_remove_body": "%1$s saldrá de tu Círculo Familiar. Tus noticias, comentarios y chat con ellos se ocultarán para ambas familias."
+    "fc_remove_body": "%1$s saldrá de tu Círculo Familiar. Tus noticias, comentarios y chat con ellos se ocultarán para ambas familias.",
+    "gc_relative_circle": "Mi círculo de parientes",
+    "ep_plan_together": "Organizar juntos",
+    "ep_invite_guests": "Invitar gente",
+    "ep_guests_tip": "Familias de tu círculo, o una persona",
+    "eg_tab_person": "Una persona",
+    "eg_pick_first": "Primero elige a alguien.",
+    "eg_no_family_yet": "Aún no hay familias en tu círculo. Toca «Una persona» para invitar a alguien.",
+    "eg_person_intro": "Solo se invita a esta persona. Le llega en HomLyst, o tú le envías un enlace.",
+    "eg_person_hint": "Busca un contacto o escribe un nombre",
+    "eg_contacts_button": "Elegir de los contactos",
+    "eg_contacts_no": "HomLyst no puede ver tus contactos. Permítelo en los ajustes del teléfono, o simplemente escribe un nombre.",
+    "eg_contacts_none": "Ningún contacto con este nombre.",
+    "eg_add_name": "Añadir a %1$s",
+    "eg_whatsapp": "Enviar por WhatsApp",
+    "eg_in_app": "Le llegó en HomLyst",
+    "eg_already": "Ya con invitación, por separado o con su familia: %1$s",
+    "eg_send_rest": "Ahora envía el enlace a quienes no tienen HomLyst.",
+    "eg_invites_you": "te invita",
+    "eg_change_later": "Puedes cambiar tu respuesta cuando quieras.",
+    "eg_send_my_answer": "Enviar mi respuesta",
+    "cf_bad_words": "Algunas de estas palabras no están permitidas en Círculo Familiar. Cámbialas e inténtalo de nuevo.",
+    "cf_stopped_title": "Círculo Familiar está cerrado para ti",
+    "cf_stopped_body": "Alguien denunció algo que compartiste y lo revisamos. Tu propio Espacio Familiar y tus listas funcionan como siempre.",
+    "cf_stopped_write": "¿Es un error? Escribe a %1$s."
   }
 }
